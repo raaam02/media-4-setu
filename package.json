@@ -1,0 +1,9 @@
+{
+  "name": "media-4-setu",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "validate": "node scripts/validate.cjs",
+    "convert": "node scripts/convert-images.mjs"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "v": 1,
+  "items": [
+    {
+      "id": "hill",
+      "god": { "en": "Shri Krishna", "hi": "श्री कृष्ण" },
+      "title": { "en": "Govardhan", "hi": "गोवर्धन" },
+      "source": { "en": "Bhagavata Purana · 10", "hi": "भागवत पुराण · 10" },
+      "desc": {
+        "en": "Krishna sheltering Vrindavan and the calves beneath Govardhan Hill.",
+        "hi": "वृंदावन और बछड़ों को गोवर्धन पर्वत के नीचे आश्रय देते कृष्ण।"
+      },
+      "file": "stories/hill.webp",
+      "thumb": "stories/hill_t.webp",
+      "aspectRatio": 1.78
+    },
+    {
+      "id": "shabari",
+      "god": { "en": "Shri Rama", "hi": "श्री राम" },
+      "title": { "en": "Shabari’s welcome", "hi": "शबरी का इंतज़ार" },
+      "source": { "en": "Ramayana · Aranya Kanda", "hi": "रामायण · अरण्य कांड" },
+      "desc": {
+        "en": "Shabari welcoming Rama and Lakshmana at her forest hermitage.",
+        "hi": "अपनी कुटिया में राम और लक्ष्मण का स्वागत करती शबरी।"
+      },
+      "file": "stories/shabari.webp",
+      "thumb": "stories/shabari_t.webp",
+      "aspectRatio": 1.78
+    },
+    {
+      "id": "shiva",
+      "god": { "en": "Lord Shiva", "hi": "भगवान शिव" },
+      "title": { "en": "Shiva and the blue throat", "hi": "शिव का कंठ नीला कैसे हुआ" },
+      "source": { "en": "Bhagavata Purana · 8", "hi": "भागवत पुराण · 8" },
+      "desc": {
+        "en": "Neelkanth Shiva holding the poison of the ocean churning to protect creation.",
+        "hi": "सृष्टि की रक्षा के लिए समुद्र मंथन का विष धारण करते नीलकंठ शिव।"
+      },
+      "file": "stories/shiva.webp",
+      "thumb": "stories/shiva_t.webp",
+      "aspectRatio": 1.78
+    },
+    {
+      "id": "prahlad",
+      "god": { "en": "Lord Narasimha", "hi": "श्री नरसिंह" },
+      "title": { "en": "Prahlad’s faith", "hi": "प्रह्लाद का विश्वास" },
+      "source": { "en": "Vishnu Purana · 1", "hi": "विष्णु पुराण · 1" },
+      "desc": {
+        "en": "Young Prahlad standing in calm prayer as Narasimha emerges from the pillar.",
+        "hi": "खंभे से नरसिंह के प्रकट होने पर हाथ जोड़कर खड़े प्रह्लाद।"
+      },
+      "file": "stories/prahlad.webp",
+      "thumb": "stories/prahlad_t.webp",
+      "aspectRatio": 1.78
+    },
+    {
+      "id": "hanuman",
+      "god": { "en": "Shri Hanuman", "hi": "श्री हनुमान" },
+      "title": { "en": "A leap across the sea", "hi": "हनुमान की उड़ान" },
+      "source": { "en": "Ramayana · Kishkindha Kanda", "hi": "रामायण · किष्किंधा कांड" },
+      "desc": {
+        "en": "Hanuman rising from Mount Mahendra toward the ocean in devotion to Rama.",
+        "hi": "राम का स्मरण कर महेंद्र पर्वत से समुद्र की ओर उड़ते हनुमान।"
+      },
+      "file": "stories/hanuman.webp",
+      "thumb": "stories/hanuman_t.webp",
+      "aspectRatio": 1.78
+    },
+    {
+      "id": "sudama",
+      "god": { "en": "Shri Krishna", "hi": "श्री कृष्ण" },
+      "title": { "en": "A handful of rice", "hi": "एक मुट्ठी चिवड़ा" },
+      "source": { "en": "Bhagavata Purana · 10", "hi": "भागवत पुराण · 10" },
+      "desc": {
+        "en": "Krishna warmly embracing his childhood friend Sudama at the palace.",
+        "hi": "महल में अपने बचपन के मित्र सुदामा को गले लगाते कृष्ण।"
+      },
+      "file": "stories/sudama.webp",
+      "thumb": "stories/sudama_t.webp",
+      "aspectRatio": 1.78
+    }
+  ]
+}
