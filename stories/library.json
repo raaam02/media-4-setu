@@ -1,0 +1,281 @@
+{
+  "v": 1,
+  "items": [
+    {
+      "id": "chalisa-hanuman",
+      "type": "chalisa",
+      "order": 1,
+      "god": { "en": "Shri Hanuman", "hi": "श्री हनुमान" },
+      "title": { "en": "Hanuman Chalisa", "hi": "हनुमान चालीसा" },
+      "source": { "en": "Goswami Tulsidas", "hi": "गोस्वामी तुलसीदास" },
+      "cover": "stories/hanuman.webp",
+      "stanzas": [
+        {
+          "kind": "doha",
+          "hi": "श्रीगुरु चरन सरोज रज, निज मन मुकुरु सुधारि।\nबरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥",
+          "en": "Cleansing the mirror of my mind with the dust of the Guru’s lotus feet, I sing the pure glory of Shri Ram, bestower of the four fruits of life."
+        },
+        {
+          "kind": "doha",
+          "hi": "बुद्धिहीन तनु जानिके, सुमिरौं पवन-कुमार।\nबल बुधि बिद्या देहु मोहिं, हरहु कलेस बिकार॥",
+          "en": "Knowing myself to be of limited wisdom, I remember the son of the Wind; grant me strength, wisdom, and knowledge, and remove all sorrows and flaws."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "जय हनुमान ज्ञान गुन सागर। जय कपीस तिहुँ लोक उजागर॥\nराम दूत अतुलित बल धामा। अंजनि-पुत्र पवनसुत नामा॥",
+          "en": "Victory to Hanuman, ocean of wisdom and virtue; victory to the Lord of Vanaras, illuminator of the three worlds. Messenger of Ram, abode of matchless strength, son of Anjani and Pavan."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "महाबीर बिक्रम बजरंगी। कुमति निवार सुमति के संगी॥\nकंचन बरन बिराज सुबेसा। कानन कुंडल कुंचित केसा॥",
+          "en": "Great hero of mighty valor, Bajrangi; remover of dark thoughts and companion of wise minds. Golden-hued, splendidly attired, wearing earrings and curly locks."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "हाथ बज्र औ ध्वजा बिराजै। काँधे मूँज जनेऊ साजै।\nसंकर सुवन केसरीनंदन। तेज प्रताप महा जग बन्दन॥",
+          "en": "Holding the thunderbolt and banner, adorned with the sacred thread across your shoulder. Incarnation of Shiva, son of Kesari, your radiant glory is revered by the entire world."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "बिद्यावान गुनी अति चातुर। राम काज करिबे को आतुर॥\nप्रभु चरित्र सुनिबे को रसिया। राम लखन सीता मन बसिया॥",
+          "en": "Learned, virtuous, and supremely wise, ever eager to carry out Shri Ram’s work. Delighted in listening to the Lord’s deeds, with Ram, Lakshman, and Sita dwelling in your heart."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "संकट तें हनुमान छुड़ावै। मन क्रम बचन ध्यान जो लावै॥\nसब पर राम तपस्वी राजा। तिन के काज सकल तुम साजा॥",
+          "en": "Hanuman frees from every crisis those who meditate on him in thought, deed, and word. Over all reigns the ascetic King Ram, and you fulfill all his tasks."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "नासै रोग हरै सब पीरा। जपत निरंतर हनुमत बीरा॥\nसंकट कटै मिटै सब पीरा। जो सुमिरै हनुमत बलबीरा॥",
+          "en": "All illness and pain vanish for one who chants the name of brave Hanuman ceaselessly. Every peril is cut away and all suffering ends for one who remembers mighty Hanuman."
+        },
+        {
+          "kind": "doha",
+          "hi": "पवनतनय संकट हरन, मंगल मूरति रूप।\nराम लखन सीता सहित, हृदय बसहु सुर भूप॥",
+          "en": "Son of the Wind, remover of troubles, embodiment of auspiciousness — dwell in my heart forever with Ram, Lakshman, and Sita."
+        }
+      ]
+    },
+    {
+      "id": "chalisa-shiv",
+      "type": "chalisa",
+      "order": 2,
+      "god": { "en": "Lord Shiva", "hi": "भगवान शिव" },
+      "title": { "en": "Shiv Chalisa", "hi": "शिव चालीसा" },
+      "source": { "en": "Traditional", "hi": "पारंपरिक" },
+      "cover": "stories/shiva.webp",
+      "stanzas": [
+        {
+          "kind": "doha",
+          "hi": "जय गणेश गिरिजा सुवन, मंगल मूल सुजान।\nकहत अयोध्यादास तुम, देहु अभय वरदान॥",
+          "en": "Victory to Ganesha, son of Girija, root of auspiciousness and wisdom; grant us the boon of fearlessness."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "जय गिरिजा पति दीन दयाला। सदा करत संतन प्रतिपाला॥\nभाल चंद्रमा सोहत नीके। कानन कुंडल नागफनी के॥",
+          "en": "Victory to the Lord of Parvati, compassionate to the humble, ever protecting the saints. The crescent moon shines upon your brow, and serpents adorn your ears."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "अंग गौर शिर गंग बहाये। मुंडमाल तन छार लगाये॥\nवस्त्र खाल बाघम्बर सोहे। छवि को देख नाग मुनि मोहे॥",
+          "en": "Radiant form with the sacred Ganga flowing from your locks, smeared with sacred ash, clad in tiger skin — sages and celestials marvel at your grace."
+        },
+        {
+          "kind": "doha",
+          "hi": "नित नेम करि प्रातः ही, पाठ करौं चालीसा।\nतुम मेरी मनोकामना, पूर्ण करो जगदीशा॥",
+          "en": "Reciting this Chalisa every morning with devotion, O Lord of the universe, fulfill my pure prayers."
+        }
+      ]
+    },
+    {
+      "id": "chalisa-ganesh",
+      "type": "chalisa",
+      "order": 3,
+      "god": { "en": "Shri Ganesha", "hi": "श्री गणेश" },
+      "title": { "en": "Ganesh Chalisa", "hi": "गणेश चालीसा" },
+      "source": { "en": "Traditional", "hi": "पारंपरिक" },
+      "cover": "feed/03.webp",
+      "stanzas": [
+        {
+          "kind": "doha",
+          "hi": "जय गणपति सद्गुण सदन, कविवर बदन कृपाल।\nविघ्न हरण मंगल करण, जय जय गिरिजालाल॥",
+          "en": "Victory to Ganapati, abode of noble virtues, compassionate remover of obstacles and bringer of auspiciousness."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "जय जय जय गणपति गणराजू। मंगल भरण करण शुभ काजू॥\nजय गजबदन सदन सुखदाता। विश्व विनायक बुद्धि विधाता॥",
+          "en": "Victory to the Lord of all hosts, who fills every endeavor with auspiciousness. Bestower of joy, elephant-faced Vinayaka, creator of wisdom."
+        },
+        {
+          "kind": "doha",
+          "hi": "श्री गणेश यह चालीसा, पाठ करै कर ध्यान।\nनित नव मंगल गृह बसै, लहै जगत सम्मान॥",
+          "en": "Whoever recites this Ganesh Chalisa with a focused heart welcomes fresh auspiciousness and honor in every step."
+        }
+      ]
+    },
+    {
+      "id": "chalisa-durga",
+      "type": "chalisa",
+      "order": 4,
+      "god": { "en": "Maa Durga", "hi": "माँ दुर्गा" },
+      "title": { "en": "Durga Chalisa", "hi": "दुर्गा चालीसा" },
+      "source": { "en": "Traditional", "hi": "पारंपरिक" },
+      "cover": "feed/06.webp",
+      "stanzas": [
+        {
+          "kind": "doha",
+          "hi": "नमो नमो दुर्गे सुख करनी। नमो नमो अम्बे दुःख हरनी॥",
+          "en": "Salutations to Maa Durga, bestower of joy; salutations to Mother Ambe, remover of all sorrow."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "निरंकार है ज्योति तुम्हारी। तिहूँ लोक फैली उजियारी॥\nशशि ललाट मुख महा विशाला। नेत्र लाल भृकुटि विकराला॥",
+          "en": "Your light is boundless, illuminating all three worlds. The moon adorns your forehead, your gaze is radiant and protective."
+        },
+        {
+          "kind": "doha",
+          "hi": "शरण शरणागत की राखहु, जगदम्बा जग मातु।\nकृपा दृष्टि कीजै सदा, हरहु सकल उत्पात॥",
+          "en": "Protect those who seek your refuge, Mother of the universe; shower your gentle grace and calm every storm."
+        }
+      ]
+    },
+    {
+      "id": "mantra-gayatri",
+      "type": "mantra",
+      "order": 1,
+      "god": { "en": "Surya Dev", "hi": "सूर्य देव" },
+      "title": { "en": "Gayatri Mantra", "hi": "गायत्री मंत्र" },
+      "source": { "en": "Rigveda · 3.62.10", "hi": "ऋग्वेद · 3.62.10" },
+      "cover": "feed/21.webp",
+      "stanzas": [
+        {
+          "kind": "mantra",
+          "hi": "ॐ भूर्भुवः स्वः\nतत्सवितुर्वरेण्यं\nभर्गो देवस्य धीमहि\nधियो यो नः प्रचोदयात्॥",
+          "en": "Om Bhur Bhuvah Svah, Tat Savitur Varenyam, Bhargo Devasya Dhimahi, Dhiyo Yo Nah Prachodayat.\n\nWe meditate on the radiant light of the Divine Creator; may that light illuminate and guide our intellect."
+        }
+      ]
+    },
+    {
+      "id": "mantra-mahamrityunjaya",
+      "type": "mantra",
+      "order": 2,
+      "god": { "en": "Lord Shiva", "hi": "भगवान शिव" },
+      "title": { "en": "Mahamrityunjaya Mantra", "hi": "महामृत्युंजय मंत्र" },
+      "source": { "en": "Rigveda · 7.59.12", "hi": "ऋग्वेद · 7.59.12" },
+      "cover": "feed/02.webp",
+      "stanzas": [
+        {
+          "kind": "mantra",
+          "hi": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्।\nउर्वारुकमिव बन्धनान् मृत्योर्मुक्षीय मामृतात्॥",
+          "en": "We worship the Three-Eyed Lord Shiva, fragrant and nourishing of all beings. May He liberate us from fear and bondage into immortality."
+        }
+      ]
+    },
+    {
+      "id": "mantra-ganesh",
+      "type": "mantra",
+      "order": 3,
+      "god": { "en": "Shri Ganesha", "hi": "श्री गणेश" },
+      "title": { "en": "Ganesh Vandana", "hi": "गणेश वंदना" },
+      "source": { "en": "Traditional", "hi": "पारंपरिक" },
+      "cover": "feed/03.webp",
+      "stanzas": [
+        {
+          "kind": "mantra",
+          "hi": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+          "en": "O Lord of curved trunk and mighty form, radiant as ten million suns, make all my endeavors free from obstacles forever."
+        }
+      ]
+    },
+    {
+      "id": "aarti-ganesh",
+      "type": "aarti",
+      "order": 1,
+      "god": { "en": "Shri Ganesha", "hi": "श्री गणेश" },
+      "title": { "en": "Jai Ganesh Deva", "hi": "जय गणेश देवा" },
+      "source": { "en": "Ganesh Aarti", "hi": "गणेश आरती" },
+      "cover": "feed/20.webp",
+      "stanzas": [
+        {
+          "kind": "stanza",
+          "hi": "जय गणेश, जय गणेश, जय गणेश देवा।\nमाता जाकी पार्वती, पिता महादेवा॥",
+          "en": "Victory to Lord Ganesha, whose mother is Parvati and whose father is Mahadeva."
+        },
+        {
+          "kind": "stanza",
+          "hi": "एकदन्त दयावन्त, चार भुजा धारी।\nमाथे पर तिलक सोहे, मूसे की सवारी॥",
+          "en": "Single-tusked, compassionate, four-armed Lord; a sacred tilak adorns your forehead as you ride upon the mouse."
+        },
+        {
+          "kind": "stanza",
+          "hi": "अंधन को आँख देत, कोढ़िन को काया।\nबांझन को पुत्र देत, निर्धन को माया॥",
+          "en": "You grant sight to the blind, healing to the frail, joy to every home, and abundance to the needy."
+        }
+      ]
+    },
+    {
+      "id": "aarti-jagdish",
+      "type": "aarti",
+      "order": 2,
+      "god": { "en": "Lord Vishnu", "hi": "भगवान विष्णु" },
+      "title": { "en": "Om Jai Jagdish Hare", "hi": "ॐ जय जगदीश हरे" },
+      "source": { "en": "Evening Aarti", "hi": "संध्या आरती" },
+      "cover": "feed/13.webp",
+      "stanzas": [
+        {
+          "kind": "stanza",
+          "hi": "ॐ जय जगदीश हरे, स्वामी जय जगदीश हरे।\nभक्त जनों के संकट, क्षण में दूर करे॥",
+          "en": "Om, victory to the Lord of the Universe, who removes the troubles of devotees in an instant."
+        },
+        {
+          "kind": "stanza",
+          "hi": "जो ध्यावे फल पावे, दुःख बिनसे मन का।\nसुख सम्पत्ति घर आवे, कष्ट मिटे तन का॥",
+          "en": "Whoever meditates on you receives peace; sorrow leaves the mind, and harmony fills the home."
+        }
+      ]
+    },
+    {
+      "id": "aarti-hanuman",
+      "type": "aarti",
+      "order": 3,
+      "god": { "en": "Shri Hanuman", "hi": "श्री हनुमान" },
+      "title": { "en": "Aarti Keeje Hanuman Lala Ki", "hi": "आरती कीजै हनुमान लला की" },
+      "source": { "en": "Hanuman Aarti", "hi": "हनुमान आरती" },
+      "cover": "feed/04.webp",
+      "stanzas": [
+        {
+          "kind": "stanza",
+          "hi": "आरती कीजै हनुमान लला की। दुष्ट दलन रघुनाथ कला की॥\nजाके बल से गिरिवर काँपै। रोग दोष जाके निकट न झाँपै॥",
+          "en": "Perform the aarti of beloved Hanuman, embodiment of Shri Ram’s grace, before whose strength mountains tremble and illness dare not approach."
+        },
+        {
+          "kind": "stanza",
+          "hi": "लंक विध्वंस कीन्ह रघुराई। तुलसीदास स्वामी कीर्ति गाई॥",
+          "en": "Serving Shri Ram with fearless devotion, Tulsidas sings the glory of his Lord."
+        }
+      ]
+    },
+    {
+      "id": "aarti-durga",
+      "type": "aarti",
+      "order": 4,
+      "god": { "en": "Maa Durga", "hi": "माँ दुर्गा" },
+      "title": { "en": "Jai Ambe Gauri", "hi": "जय अम्बे गौरी" },
+      "source": { "en": "Durga Aarti", "hi": "दुर्गा आरती" },
+      "cover": "feed/06.webp",
+      "stanzas": [
+        {
+          "kind": "stanza",
+          "hi": "जय अम्बे गौरी, मैया जय श्यामा गौरी।\nतुमको निशदिन ध्यावत, हरि ब्रह्मा शिव री॥",
+          "en": "Victory to Mother Ambe Gauri, upon whom Vishnu, Brahma, and Shiva meditate day and night."
+        },
+        {
+          "kind": "stanza",
+          "hi": "माँग सिंदूर विराजत, टीको मृगमद को।\nउज्ज्वल से दोउ नैना, चन्द्रवदन नीको॥",
+          "en": "Adorned with sacred vermilion and a serene moon-like face, your radiant eyes bless all creation."
+        }
+      ]
+    }
+  ]
+}

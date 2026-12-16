@@ -65,4 +65,16 @@ validateManifest('stories/stories.json', [
   'file',
 ])
 
+const libPath = path.join(root, 'stories/library.json')
+if (fs.existsSync(libPath)) {
+  const lib = JSON.parse(fs.readFileSync(libPath, 'utf8'))
+  if (!Array.isArray(lib.items)) fail('stories/library.json: items must be array')
+  for (const item of lib.items || []) {
+    if (!item.id || !item.type || !item.god?.en || !item.title?.en || !Array.isArray(item.stanzas)) {
+      fail(`stories/library.json (${item.id || 'unknown'}): invalid entry`)
+    }
+  }
+  console.log(`stories/library.json: ${(lib.items || []).length} entries`)
+}
+
 if (errors > 0) process.exit(1)
