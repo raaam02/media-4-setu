@@ -1,152 +1,956 @@
 {
-  "v": 1,
+  "v": 2,
   "items": [
     {
       "id": "chalisa-hanuman",
       "type": "chalisa",
       "order": 1,
-      "god": { "en": "Shri Hanuman", "hi": "श्री हनुमान" },
-      "title": { "en": "Hanuman Chalisa", "hi": "हनुमान चालीसा" },
-      "source": { "en": "Goswami Tulsidas", "hi": "गोस्वामी तुलसीदास" },
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Hanuman Chalisa",
+        "hi": "हनुमान चालीसा"
+      },
+      "source": {
+        "en": "Goswami Tulsidas",
+        "hi": "गोस्वामी तुलसीदास"
+      },
       "cover": "stories/hanuman.webp",
       "stanzas": [
         {
           "kind": "doha",
-          "hi": "श्रीगुरु चरन सरोज रज, निज मन मुकुरु सुधारि।\nबरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥",
-          "en": "Cleansing the mirror of my mind with the dust of the Guru’s lotus feet, I sing the pure glory of Shri Ram, bestower of the four fruits of life."
+          "hi": "श्रीगुरु चरन सरोज रज\nनिज मनु मुकुरु सुधारि ।\nबरनउँ रघुबर बिमल जसु\nजो दायकु फल चारि ॥",
+          "en": "With my teacher's grace I clear my mind and sing of Rama, giver of life's four blessings."
         },
         {
           "kind": "doha",
-          "hi": "बुद्धिहीन तनु जानिके, सुमिरौं पवन-कुमार।\nबल बुधि बिद्या देहु मोहिं, हरहु कलेस बिकार॥",
-          "en": "Knowing myself to be of limited wisdom, I remember the son of the Wind; grant me strength, wisdom, and knowledge, and remove all sorrows and flaws."
+          "hi": "बुद्धिहीन तनु जानिके\nसुमिरौं पवन-कुमार ।\nबल बुधि बिद्या देहु मोहिं\nहरहु कलेस बिकार ॥",
+          "en": "Son of the wind, grant me strength, discernment and learning. Take away my faults and sorrow."
         },
         {
           "kind": "chaupai",
-          "hi": "जय हनुमान ज्ञान गुन सागर। जय कपीस तिहुँ लोक उजागर॥\nराम दूत अतुलित बल धामा। अंजनि-पुत्र पवनसुत नामा॥",
-          "en": "Victory to Hanuman, ocean of wisdom and virtue; victory to the Lord of Vanaras, illuminator of the three worlds. Messenger of Ram, abode of matchless strength, son of Anjani and Pavan."
+          "hi": "जय हनुमान ज्ञान गुन सागर ।\nजय कपीस तिहुँ लोक उजागर ॥",
+          "en": "Praise Hanuman, ocean of wisdom and virtue, whose glory shines in all three worlds."
         },
         {
           "kind": "chaupai",
-          "hi": "महाबीर बिक्रम बजरंगी। कुमति निवार सुमति के संगी॥\nकंचन बरन बिराज सुबेसा। कानन कुंडल कुंचित केसा॥",
-          "en": "Great hero of mighty valor, Bajrangi; remover of dark thoughts and companion of wise minds. Golden-hued, splendidly attired, wearing earrings and curly locks."
+          "hi": "राम दूत अतुलित बल धामा ।\nअंजनि पुत्र पवनसुत नामा ॥",
+          "en": "You carry Rama's message, a mighty son of Anjana and the wind."
         },
         {
           "kind": "chaupai",
-          "hi": "हाथ बज्र औ ध्वजा बिराजै। काँधे मूँज जनेऊ साजै।\nसंकर सुवन केसरीनंदन। तेज प्रताप महा जग बन्दन॥",
-          "en": "Holding the thunderbolt and banner, adorned with the sacred thread across your shoulder. Incarnation of Shiva, son of Kesari, your radiant glory is revered by the entire world."
+          "hi": "महाबीर बिक्रम बजरंगी ।\nकुमति निवार सुमति के संगी ॥",
+          "en": "Great hero, you dispel unwise thoughts and bring good company."
         },
         {
           "kind": "chaupai",
-          "hi": "बिद्यावान गुनी अति चातुर। राम काज करिबे को आतुर॥\nप्रभु चरित्र सुनिबे को रसिया। राम लखन सीता मन बसिया॥",
-          "en": "Learned, virtuous, and supremely wise, ever eager to carry out Shri Ram’s work. Delighted in listening to the Lord’s deeds, with Ram, Lakshman, and Sita dwelling in your heart."
+          "hi": "कंचन बरन बिराज सुबेसा ।\nकानन कुण्डल कुँचित केसा ॥",
+          "en": "Golden in colour, you wear earrings and have curling hair."
         },
         {
           "kind": "chaupai",
-          "hi": "संकट तें हनुमान छुड़ावै। मन क्रम बचन ध्यान जो लावै॥\nसब पर राम तपस्वी राजा। तिन के काज सकल तुम साजा॥",
-          "en": "Hanuman frees from every crisis those who meditate on him in thought, deed, and word. Over all reigns the ascetic King Ram, and you fulfill all his tasks."
+          "hi": "हाथ बज्र अरु ध्वजा बिराजै ।\nकाँधे मूँज जनेउ साजै ॥",
+          "en": "You hold the thunderbolt and banner, with a sacred thread across your shoulder."
         },
         {
           "kind": "chaupai",
-          "hi": "नासै रोग हरै सब पीरा। जपत निरंतर हनुमत बीरा॥\nसंकट कटै मिटै सब पीरा। जो सुमिरै हनुमत बलबीरा॥",
-          "en": "All illness and pain vanish for one who chants the name of brave Hanuman ceaselessly. Every peril is cut away and all suffering ends for one who remembers mighty Hanuman."
+          "hi": "शंकर स्वयं/सुवन केसरी नंदन ।\nतेज प्रताप महा जगवंदन ॥",
+          "en": "Born of Shiva's power, joy of Kesari, the world honours your radiance."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "बिद्यावान गुनी अति चातुर ।\nराम काज करिबे को आतुर ॥",
+          "en": "Wise and accomplished, you are always eager to serve Rama."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "प्रभु चरित्र सुनिबे को रसिया ।\nराम लखन सीता मन बसिया ॥",
+          "en": "You love hearing Rama's deeds. Rama, Lakshmana and Sita dwell in your heart."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "सूक्ष्म रूप धरि सियहिं दिखावा ।\nबिकट रूप धरि लंक जरावा ॥",
+          "en": "You appeared small before Sita, then took a fierce form to burn Lanka."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "भीम रूप धरि असुर सँहारे ।\nरामचन्द्र के काज सँवारे ॥",
+          "en": "In a mighty form you defeated demons and served Rama's purpose."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "लाय सजीवन लखन जियाए ।\nश्री रघुबीर हरषि उर लाये ॥",
+          "en": "You brought the life-restoring herb to Lakshmana, and Rama embraced you."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "रघुपति कीन्ही बहुत बड़ाई ।\nतुम मम प्रिय भरतहि सम भाई ॥",
+          "en": "Rama praised you, saying you were as dear to him as Bharata."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "सहस बदन तुम्हरो जस गावैं ।\nअस कहि श्रीपति कण्ठ लगावैं ॥",
+          "en": "Rama embraced you and said a thousand mouths would sing your praise."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "सनकादिक ब्रह्मादि मुनीसा ।\nनारद सारद सहित अहीसा ॥",
+          "en": "The sages, Brahma, Narada, Saraswati and Shesha sing of you."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "जम कुबेर दिगपाल जहाँ ते ।\nकबि कोबिद कहि सके कहाँ ते ॥",
+          "en": "Even the guardians of the world and the finest poets cannot fully tell your glory."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "तुम उपकार सुग्रीवहिं कीह्ना ।\nराम मिलाय राज पद दीह्ना ॥",
+          "en": "You brought Sugriva to Rama and helped him regain his kingdom."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "तुम्हरो मंत्र बिभीषण माना ।\nलंकेश्वर भए सब जग जाना ॥",
+          "en": "Vibhishana followed your counsel and became king of Lanka."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "जुग सहस्त्र जोजन पर भानु ।\nलील्यो ताहि मधुर फल जानू ॥",
+          "en": "As a child you thought the distant sun was a sweet fruit."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "प्रभु मुद्रिका मेलि मुख माहीं ।\nजलधि लाँघि गये अचरज नाहीं ॥",
+          "en": "Carrying Rama's ring in your mouth, you crossed the sea with ease."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "दुर्गम काज जगत के जेते ।\nसुगम अनुग्रह तुम्हरे तेते ॥",
+          "en": "Through your grace even difficult tasks become easy."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "राम दुआरे तुम रखवारे ।\nहोत न आज्ञा बिनु पैसारे ॥",
+          "en": "You guard Rama's door. None enter without your blessing."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "सब सुख लहै तुम्हारी सरना ।\nतुम रक्षक काहू को डरना ॥",
+          "en": "Those who take refuge in you find peace and need not fear."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "आपन तेज सम्हारो आपै ।\nतीनों लोक हाँक तै काँपै ॥",
+          "en": "Only you can restrain your strength. Your roar shakes the three worlds."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "भूत पिशाच निकट नहिं आवै ।\nमहावीर जब नाम सुनावै ॥",
+          "en": "The sound of your name drives frightening spirits away."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "नासै रोग हरै सब पीरा ।\nजपत निरंतर हनुमत बीरा ॥",
+          "en": "The poet calls on Hanuman to ease illness and pain through remembrance."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "संकट तै हनुमान छुडावै ।\nमन क्रम बचन ध्यान जो लावै ॥",
+          "en": "You rescue those who turn to you in thought, word and deed."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "सब पर राम तपस्वी राजा ।\nतिनके काज सकल तुम साजा ॥",
+          "en": "Rama is the sovereign ascetic, and you carry out his work."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "और मनोरथ जो कोई लावै ।\nसोई अमित जीवन फल पावै ॥",
+          "en": "Those who come with a heartfelt wish receive abundant blessings."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "चारों जुग परताप तुम्हारा ।\nहै परसिद्ध जगत उजियारा ॥",
+          "en": "Your fame shines through all four ages."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "साधु सन्त के तुम रखवारे ।\nअसुर निकंदन राम दुलारे ॥",
+          "en": "You protect saints, overcome evil and are dear to Rama."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "अष्ट सिद्धि नौ निधि के दाता ।\nअस बर दीन जानकी माता ॥",
+          "en": "Mother Sita blessed you to bestow eight powers and nine treasures."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "राम रसायन तुम्हरे पासा ।\nसदा रहो रघुपति के दासा ॥",
+          "en": "You hold the nectar of devotion to Rama and remain his servant."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "तुम्हरे भजन राम को पावै ।\nजनम जनम के दुख बिसरावै ॥",
+          "en": "Devotion to you leads to Rama and releases grief carried over many lives."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "अंतकाल रघुवरपुर जाई ।\nजहाँ जन्म हरिभक्त कहाई ॥",
+          "en": "At life's end devotees reach Rama, and in rebirth remain devoted to him."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "और देवता चित्त ना धरई ।\nहनुमत सेइ सर्ब सुख करई ॥",
+          "en": "The poet finds all the joy he seeks in serving Hanuman."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "संकट कटै मिटै सब पीरा ।\nजो सुमिरै हनुमत बलबीरा ॥",
+          "en": "Remembering the mighty Hanuman brings relief in troubled times."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "जै जै जै हनुमान गोसाईं ।\nकृपा करहु गुरुदेव की नाईं ॥",
+          "en": "Victory to you, Hanuman. Guide me with a teacher's kindness."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "जो सत बार पाठ कर कोई ।\nछूटहि बंदि महा सुख होई ॥",
+          "en": "The poet says that a hundred recitations bring freedom and joy."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "जो यह पढ़ै हनुमान चालीसा ।\nहोय सिद्धि साखी गौरीसा ॥",
+          "en": "Shiva bears witness to the fruit of reading this Chalisa."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "तुलसीदास सदा हरि चेरा ।\nकीजै नाथ हृदय मह डेरा ॥",
+          "en": "Tulsidas asks Hanuman to make his home in the poet's heart."
         },
         {
           "kind": "doha",
-          "hi": "पवनतनय संकट हरन, मंगल मूरति रूप।\nराम लखन सीता सहित, हृदय बसहु सुर भूप॥",
-          "en": "Son of the Wind, remover of troubles, embodiment of auspiciousness — dwell in my heart forever with Ram, Lakshman, and Sita."
+          "hi": "पवन तनय संकट हरन,\nमंगल मूरति रूप ।\nराम लखन सीता सहित,\nहृदय बसहु सुर भूप ॥",
+          "en": "Son of the wind, remover of distress, live in my heart with Rama, Lakshmana and Sita."
         }
-      ]
+      ],
+      "textReference": "https://www.bhaktibharat.com/chalisa/shri-hanuman-chalisa"
     },
     {
       "id": "chalisa-shiv",
       "type": "chalisa",
       "order": 2,
-      "god": { "en": "Lord Shiva", "hi": "भगवान शिव" },
-      "title": { "en": "Shiv Chalisa", "hi": "शिव चालीसा" },
-      "source": { "en": "Traditional", "hi": "पारंपरिक" },
+      "god": {
+        "en": "Lord Shiva",
+        "hi": "भगवान शिव"
+      },
+      "title": {
+        "en": "Shiv Chalisa",
+        "hi": "शिव चालीसा"
+      },
+      "source": {
+        "en": "Traditional",
+        "hi": "पारंपरिक"
+      },
       "cover": "stories/shiva.webp",
       "stanzas": [
         {
           "kind": "doha",
-          "hi": "जय गणेश गिरिजा सुवन, मंगल मूल सुजान।\nकहत अयोध्यादास तुम, देहु अभय वरदान॥",
-          "en": "Victory to Ganesha, son of Girija, root of auspiciousness and wisdom; grant us the boon of fearlessness."
+          "hi": "जय गणेश गिरिजा सुवन,\nमंगल मूल सुजान ।\nकहत अयोध्यादास तुम,\nदेहु अभय वरदान ॥",
+          "en": "Ganesha, son of Girija and source of auspiciousness, grant Ayodhyadas freedom from fear."
         },
         {
           "kind": "chaupai",
-          "hi": "जय गिरिजा पति दीन दयाला। सदा करत संतन प्रतिपाला॥\nभाल चंद्रमा सोहत नीके। कानन कुंडल नागफनी के॥",
-          "en": "Victory to the Lord of Parvati, compassionate to the humble, ever protecting the saints. The crescent moon shines upon your brow, and serpents adorn your ears."
+          "hi": "जय गिरिजा पति दीन दयाला ।\nसदा करत सन्तन प्रतिपाला ॥",
+          "en": "Lord of Girija, compassionate protector, watch over the humble."
         },
         {
           "kind": "chaupai",
-          "hi": "अंग गौर शिर गंग बहाये। मुंडमाल तन छार लगाये॥\nवस्त्र खाल बाघम्बर सोहे। छवि को देख नाग मुनि मोहे॥",
-          "en": "Radiant form with the sacred Ganga flowing from your locks, smeared with sacred ash, clad in tiger skin — sages and celestials marvel at your grace."
+          "hi": "भाल चन्द्रमा सोहत नीके ।\nकानन कुण्डल नागफनी के ॥",
+          "en": "The moon adorns your brow, serpents your ears."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "अंग गौर शिर गंग बहाये ।\nमुण्डमाल तन क्षार लगाए ॥",
+          "en": "Your fair body bears sacred ash and a garland of skulls."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "वस्त्र खाल बाघम्बर सोहे ।\nछवि को देखि नाग मन मोहे ॥",
+          "en": "You wear a tiger skin. Even the serpent kings delight in your beauty."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "मैना मातु की हवे दुलारी ।\nबाम अंग सोहत छवि न्यारी ॥",
+          "en": "Maina's beloved daughter sits at your left in matchless splendour."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "कर त्रिशूल सोहत छवि भारी ।\nकरत सदा शत्रुन क्षयकारी ॥",
+          "en": "Your trident has always overcome hostile forces."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "नन्दि गणेश सोहै तहँ कैसे ।\nसागर मध्य कमल हैं जैसे ॥",
+          "en": "Nandi and Ganesha grace your side like lotuses on water."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "कार्तिक श्याम और गणराऊ ।\nया छवि को कहि जात न काऊ ॥",
+          "en": "Kartikeya and your attendants add to a sight beyond words."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "देवन जबहीं जाय पुकारा ।\nतब ही दुख प्रभु आप निवारा ॥",
+          "en": "When Taraka troubled the gods they called on you."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "किया उपद्रव तारक भारी ।\nदेवन सब मिलि तुमहिं जुहारी ॥",
+          "en": "Hearing their plea, you found a way to save them."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "तुरत षडानन आप पठायउ ।\nलवनिमेष महँ मारि गिरायउ ॥",
+          "en": "You sent six-faced Kartikeya, who swiftly defeated the demon."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "आप जलंधर असुर संहारा ।\nसुयश तुम्हार विदित संसारा ॥",
+          "en": "Your victory over Jalandhara is known throughout the world."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "त्रिपुरासुर सन युद्ध मचाई ।\nसबहिं कृपा कर लीन बचाई ॥",
+          "en": "You fought Tripurasura and delivered all beings from distress."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "किया तपहिं भागीरथ भारी ।\nपुरब प्रतिज्ञा तासु पुरारी ॥",
+          "en": "Bhagiratha's penance fulfilled his ancestors' hope."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "दानिन महँ तुम सम कोउ नाहीं ।\nसेवक स्तुति करत सदाहीं ॥",
+          "en": "None is more generous than you, say those who serve you."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "वेद नाम महिमा तव गाई।\nअकथ अनादि भेद नहिं पाई ॥",
+          "en": "Even the Vedas cannot fathom your mysteries."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "प्रकटी उदधि मंथन में ज्वाला ।\nजरत सुरासुर भए विहाला ॥",
+          "en": "Poison rose from the churning sea and the worlds were in peril."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "कीन्ही दया तहं करी सहाई ।\nनीलकण्ठ तब नाम कहाई ॥",
+          "en": "You drank the poison and became the blue-throated Lord."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "पूजन रामचन्द्र जब कीन्हा ।\nजीत के लंक विभीषण दीन्हा ॥",
+          "en": "Before his victory Rama worshipped you, and you blessed him."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "सहस कमल में हो रहे धारी ।\nकीन्ह परीक्षा तबहिं पुरारी ॥",
+          "en": "A thousand lotuses were offered and you tested the devotion behind them."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "एक कमल प्रभु राखेउ जोई ।\nकमल नयन पूजन चहं सोई ॥",
+          "en": "You hid one lotus and the devotee resolved to offer an eye."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "कठिन भक्ति देखी प्रभु शंकर ।\nभए प्रसन्न दिए इच्छित वर ॥",
+          "en": "Pleased by such devotion, you granted the desired blessing."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "जय जय जय अनन्त अविनाशी ।\nकरत कृपा सब के घटवासी ॥",
+          "en": "Glory to the eternal, indestructible one who gives grace freely."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "दुष्ट सकल नित मोहि सतावै ।\nभ्रमत रहौं मोहि चैन न आवै ॥",
+          "en": "Trouble surrounds me and I wander without peace."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "त्राहि त्राहि मैं नाथ पुकारो ।\nयेहि अवसर मोहि आन उबारो ॥",
+          "en": "I call out to you, Lord. Come to my aid now."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "लै त्रिशूल शत्रुन को मारो ।\nसंकट से मोहि आन उबारो ॥",
+          "en": "Take up your trident and free me from danger."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "मात-पिता भ्राता सब होई ।\nसंकट में पूछत नहिं कोई ॥",
+          "en": "Those closest to me cannot help me in this hour of distress."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "स्वामी एक है आस तुम्हारी ।\nआय हरहु मम संकट भारी ॥",
+          "en": "You alone are my hope. Please lift my sorrow."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "धन निर्धन को देत सदा हीं ।\nजो कोई जांचे सो फल पाहीं ॥",
+          "en": "You are generous to the poor and answer those who ask."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "अस्तुति केहि विधि करैं तुम्हारी ।\nक्षमहु नाथ अब चूक हमारी ॥",
+          "en": "How can I praise you worthily? Forgive my shortcomings."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "शंकर हो संकट के नाशन ।\nमंगल कारण विघ्न विनाशन ॥",
+          "en": "Shiva, you remove obstacles and bring joy and blessings."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "योगी यति मुनि ध्यान लगावैं ।\nशारद नारद शीश नवावैं ॥",
+          "en": "Yogis and sages meditate on you. Even Saraswati bows before you."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "नमो नमो जय नमः शिवाय ।\nसुर ब्रह्मादिक पार न पाय ॥",
+          "en": "I bow to Shiva, whom the gods themselves cannot fully know."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "जो यह पाठ करे मन लाई ।\nता पर होत है शम्भु सहाई ॥",
+          "en": "May all who recite this prayer receive your help."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "ॠनियां जो कोई हो अधिकारी ।\nपाठ करे सो पावन हारी ॥",
+          "en": "The prayer asks for relief for those burdened by debt."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "पुत्र हीन कर इच्छा जोई ।\nनिश्चय शिव प्रसाद तेहि होई ॥",
+          "en": "Those longing for children seek Shiva's blessing."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "पण्डित त्रयोदशी को लावे ।\nध्यान पूर्वक होम करावे ॥",
+          "en": "On the thirteenth lunar day the priest makes a mindful fire offering."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "त्रयोदशी व्रत करै हमेशा ।\nताके तन नहीं रहै कलेशा ॥",
+          "en": "The verse praises the observance of the thirteenth-day fast."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "धूप दीप नैवेद्य चढ़ावे ।\nशंकर सम्मुख पाठ सुनावे ॥",
+          "en": "Offer incense, light and food, then recite in Shiva's presence."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "जन्म जन्म के पाप नसावे ।\nअन्त धाम शिवपुर में पावे ॥",
+          "en": "The poet prays for release from past wrongs and a place in Shiva's abode."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "कहैं अयोध्यादास आस तुम्हारी ।\nजानि सकल दुःख हरहु हमारी ॥",
+          "en": "Ayodhyadas asks Shiva to recognise his distress and take it away."
         },
         {
           "kind": "doha",
-          "hi": "नित नेम करि प्रातः ही, पाठ करौं चालीसा।\nतुम मेरी मनोकामना, पूर्ण करो जगदीशा॥",
-          "en": "Reciting this Chalisa every morning with devotion, O Lord of the universe, fulfill my pure prayers."
+          "hi": "नित्त नेम कर प्रातः ही,\nपाठ करौं चालीसा ।\nतुम मेरी मनोकामना,\nपूर्ण करो जगदीश ॥",
+          "en": "I recite this Chalisa every day. Lord of the world, hear my wish."
+        },
+        {
+          "kind": "doha",
+          "hi": "मगसर छठि हेमन्त ॠतु,\nसंवत चौसठ जान ।\nअस्तुति चालीसा शिवहि,\nपूर्ण कीन कल्याण ॥",
+          "en": "The poet records the winter date when this hymn to Shiva was completed."
         }
-      ]
+      ],
+      "textReference": "https://www.bhaktibharat.com/chalisa/shiv-chalisa"
     },
     {
       "id": "chalisa-ganesh",
       "type": "chalisa",
       "order": 3,
-      "god": { "en": "Shri Ganesha", "hi": "श्री गणेश" },
-      "title": { "en": "Ganesh Chalisa", "hi": "गणेश चालीसा" },
-      "source": { "en": "Traditional", "hi": "पारंपरिक" },
+      "god": {
+        "en": "Shri Ganesha",
+        "hi": "श्री गणेश"
+      },
+      "title": {
+        "en": "Ganesh Chalisa",
+        "hi": "गणेश चालीसा"
+      },
+      "source": {
+        "en": "Traditional",
+        "hi": "पारंपरिक"
+      },
       "cover": "feed/03.webp",
       "stanzas": [
         {
           "kind": "doha",
-          "hi": "जय गणपति सद्गुण सदन, कविवर बदन कृपाल।\nविघ्न हरण मंगल करण, जय जय गिरिजालाल॥",
-          "en": "Victory to Ganapati, abode of noble virtues, compassionate remover of obstacles and bringer of auspiciousness."
+          "hi": "जय गणपति सदगुण सदन,\nकविवर बदन कृपाल ।\nविघ्न हरण मंगल करण,\nजय जय गिरिजालाल ॥",
+          "en": "Ganesha, home of virtue, bless the poet and remove obstacles."
         },
         {
           "kind": "chaupai",
-          "hi": "जय जय जय गणपति गणराजू। मंगल भरण करण शुभ काजू॥\nजय गजबदन सदन सुखदाता। विश्व विनायक बुद्धि विधाता॥",
-          "en": "Victory to the Lord of all hosts, who fills every endeavor with auspiciousness. Bestower of joy, elephant-faced Vinayaka, creator of wisdom."
+          "hi": "जय जय जय गणपति गणराजू ।\nमंगल भरण करण शुभः काजू ॥",
+          "en": "Glory to the king of the ganas, who brings goodness to those who seek it."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "जै गजबदन सदन सुखदाता ।\nविश्व विनायका बुद्धि विधाता ॥",
+          "en": "Elephant-faced Lord, giver of happiness and wisdom, the world bows to you."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "वक्र तुण्ड शुची शुण्ड सुहावना ।\nतिलक त्रिपुण्ड भाल मन भावन ॥",
+          "en": "Your curved trunk, pure brow and three sacred marks delight the eye."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "राजत मणि मुक्तन उर माला ।\nस्वर्ण मुकुट शिर नयन विशाला ॥",
+          "en": "You wear a jewelled crown, golden ornaments and a necklace of pearls."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "पुस्तक पाणि कुठार त्रिशूलं ।\nमोदक भोग सुगन्धित फूलं ॥",
+          "en": "You carry a book, an axe and a trident. Sweets and flowers are offered to you."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "सुन्दर पीताम्बर तन साजित ।\nचरण पादुका मुनि मन राजित ॥",
+          "en": "You wear yellow silk and sandals that grace your feet."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "धनि शिव सुवन षडानन भ्राता ।\nगौरी लालन विश्व-विख्याता ॥",
+          "en": "Blessed son of Shiva and joy of Gauri, the world honours you."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "ऋद्धि-सिद्धि तव चंवर सुधारे ।\nमुषक वाहन सोहत द्वारे ॥",
+          "en": "Prosperity and accomplishment serve you. Your mouse waits at your door."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "कहौ जन्म शुभ कथा तुम्हारी ।\nअति शुची पावन मंगलकारी ॥",
+          "en": "May I tell the auspicious story of your birth in a few words."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "एक समय गिरिराज कुमारी ।\nपुत्र हेतु तप कीन्हा भारी ॥",
+          "en": "Once Girija undertook deep penance hoping for a son."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "भयो यज्ञ जब पूर्ण अनूपा ।\nतब पहुंच्यो तुम धरी द्विज रूपा ॥",
+          "en": "When her sacrifice was complete, a visitor appeared in the form of a Brahmin."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "अतिथि जानी के गौरी सुखारी ।\nबहुविधि सेवा करी तुम्हारी ॥",
+          "en": "She welcomed the guest and served him with care."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "अति प्रसन्न हवै तुम वर दीन्हा ।\nमातु पुत्र हित जो तप कीन्हा ॥",
+          "en": "Pleased with her hospitality, he offered a blessing."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "मिलहि पुत्र तुहि, बुद्धि विशाला ।\nबिना गर्भ धारण यहि काला ॥",
+          "en": "He said she would have a wise child without equal."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "गणनायक गुण ज्ञान निधाना ।\nपूजित प्रथम रूप भगवाना ॥",
+          "en": "Her son would lead the ganas and be honoured first."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "अस कही अन्तर्धान रूप हवै ।\nपालना पर बालक स्वरूप हवै ॥",
+          "en": "The visitor disappeared and returned as a child in the cradle."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "बनि शिशु रुदन जबहिं तुम ठाना ।\nलखि मुख सुख नहिं गौरी समाना ॥",
+          "en": "The infant's cry brought the joyful mother running."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "सकल मगन, सुखमंगल गावहिं ।\nनाभ ते सुरन, सुमन वर्षावहिं ॥",
+          "en": "Everyone rejoiced and the heavens showered flowers."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "शम्भु, उमा, बहुदान लुटावहिं ।\nसुर मुनिजन, सुत देखन आवहिं ॥",
+          "en": "Shiva and Uma gave gifts as gods and sages came to see the child."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "लखि अति आनन्द मंगल साजा ।\nदेखन भी आये शनि राजा ॥",
+          "en": "Shani came too, but hesitated to look at the baby."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "निज अवगुण गुनि शनि मन माहीं ।\nबालक, देखन चाहत नाहीं ॥",
+          "en": "Remembering the danger of his gaze, Shani stood aside."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "गिरिजा कछु मन भेद बढायो ।\nउत्सव मोर, न शनि तुही भायो ॥",
+          "en": "Girija wondered why he would not look at her son."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "कहत लगे शनि, मन सकुचाई ।\nका करिहौ, शिशु मोहि दिखाई ॥",
+          "en": "Shani explained what harm his gaze might bring."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "नहिं विश्वास, उमा उर भयऊ ।\nशनि सों बालक देखन कहयऊ ॥",
+          "en": "At the mother's insistence he glanced at the child."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "पदतहिं शनि दृग कोण प्रकाशा ।\nबालक सिर उड़ि गयो अकाशा ॥",
+          "en": "The infant's head was lost and grief spread at once."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "गिरिजा गिरी विकल हवै धरणी ।\nसो दुःख दशा गयो नहीं वरणी ॥",
+          "en": "The parents were distraught at the sight."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "हाहाकार मच्यौ कैलाशा ।\nशनि कीन्हों लखि सुत को नाशा ॥",
+          "en": "All Kailash cried out in sorrow."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "तुरत गरुड़ चढ़ि विष्णु सिधायो ।\nकाटी चक्र सो गज सिर लाये ॥",
+          "en": "Vishnu rode Garuda and returned with an elephant's head."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "बालक के धड़ ऊपर धारयो ।\nप्राण मन्त्र पढ़ि शंकर डारयो ॥",
+          "en": "He joined it to the child's body and restored life."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "नाम गणेश शम्भु तब कीन्हे ।\nप्रथम पूज्य बुद्धि निधि, वर दीन्हे ॥",
+          "en": "Shiva named him Ganesha and granted him first worship."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "बुद्धि परीक्षा जब शिव कीन्हा ।\nपृथ्वी कर प्रदक्षिणा लीन्हा ॥",
+          "en": "When wisdom was tested, the brothers were asked to circle the world."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "चले षडानन, भरमि भुलाई ।\nरचे बैठ तुम बुद्धि उपाई ॥",
+          "en": "Six-faced Kartikeya set out while Ganesha considered the task."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "चरण मातु-पितु के धर लीन्हें ।\nतिनके सात प्रदक्षिण कीन्हें ॥",
+          "en": "Ganesha circled his parents, seeing the whole world in them."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "धनि गणेश कही शिव हिये हरषे ।\nनभ ते सुरन सुमन बहु बरसे ॥",
+          "en": "The gods praised his wisdom and showered flowers."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "तुम्हरी महिमा बुद्धि बड़ाई ।\nशेष सहसमुख सके न गाई ॥",
+          "en": "Even a thousand voices cannot finish singing your glory."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "मैं मतिहीन मलीन दुखारी ।\nकरहूं कौन विधि विनय तुम्हारी ॥",
+          "en": "I lack wisdom. Please forgive my mistakes."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "भजत रामसुन्दर प्रभुदासा ।\nजग प्रयाग, ककरा, दुर्वासा ॥",
+          "en": "Ramsundar sings your praise and takes refuge at your feet."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "अब प्रभु दया दीना पर कीजै ।\nअपनी शक्ति भक्ति कुछ दीजै ॥",
+          "en": "Show mercy and give me the strength of devotion."
         },
         {
           "kind": "doha",
-          "hi": "श्री गणेश यह चालीसा, पाठ करै कर ध्यान।\nनित नव मंगल गृह बसै, लहै जगत सम्मान॥",
-          "en": "Whoever recites this Ganesh Chalisa with a focused heart welcomes fresh auspiciousness and honor in every step."
+          "hi": "श्री गणेश यह चालीसा,\nपाठ करै कर ध्यान ।\nनित नव मंगल गृह बसै,\nलहे जगत सन्मान ॥",
+          "en": "May a home where this Chalisa is recited welcome fresh blessings each day."
+        },
+        {
+          "kind": "doha",
+          "hi": "सम्बन्ध अपने सहस्त्र दश,\nऋषि पंचमी दिनेश ।\nपूरण चालीसा भयो,\nमंगल मूर्ती गणेश ॥",
+          "en": "The poet marks the completion of the hymn on Rishi Panchami and honours Ganesha."
         }
-      ]
+      ],
+      "textReference": "https://www.bhaktibharat.com/chalisa/ganesh-chalisa"
     },
     {
       "id": "chalisa-durga",
       "type": "chalisa",
       "order": 4,
-      "god": { "en": "Maa Durga", "hi": "माँ दुर्गा" },
-      "title": { "en": "Durga Chalisa", "hi": "दुर्गा चालीसा" },
-      "source": { "en": "Traditional", "hi": "पारंपरिक" },
+      "god": {
+        "en": "Maa Durga",
+        "hi": "माँ दुर्गा"
+      },
+      "title": {
+        "en": "Durga Chalisa",
+        "hi": "दुर्गा चालीसा"
+      },
+      "source": {
+        "en": "Traditional",
+        "hi": "पारंपरिक"
+      },
       "cover": "feed/06.webp",
       "stanzas": [
         {
-          "kind": "doha",
-          "hi": "नमो नमो दुर्गे सुख करनी। नमो नमो अम्बे दुःख हरनी॥",
-          "en": "Salutations to Maa Durga, bestower of joy; salutations to Mother Ambe, remover of all sorrow."
+          "kind": "chaupai",
+          "hi": "नमो नमो दुर्गे सुख करनी ।\nनमो नमो दुर्गे दुःख हरनी ॥",
+          "en": "I bow to Durga, giver of joy and remover of sorrow."
         },
         {
           "kind": "chaupai",
-          "hi": "निरंकार है ज्योति तुम्हारी। तिहूँ लोक फैली उजियारी॥\nशशि ललाट मुख महा विशाला। नेत्र लाल भृकुटि विकराला॥",
-          "en": "Your light is boundless, illuminating all three worlds. The moon adorns your forehead, your gaze is radiant and protective."
+          "hi": "निरंकार है ज्योति तुम्हारी ।\nतिहूँ लोक फैली उजियारी ॥",
+          "en": "Your formless radiance lights all three worlds."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "शशि ललाट मुख महाविशाला ।\nनेत्र लाल भृकुटि विकराला ॥",
+          "en": "The moon shines on your brow. Your eyes are red and your brows fierce."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "रूप मातु को अधिक सुहावे ।\nदरश करत जन अति सुख पावे ॥",
+          "en": "Mother, your beauty brings joy to those who see you."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "तुम संसार शक्ति लै कीना ।\nपालन हेतु अन्न धन दीना ॥",
+          "en": "You sustain the world with your power and provide food and wealth."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "अन्नपूर्णा हुई जग पाला ।\nतुम ही आदि सुन्दरी बाला ॥",
+          "en": "As Annapurna you nourish all. You are the ever-young primordial beauty."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "प्रलयकाल सब नाशन हारी ।\nतुम गौरी शिवशंकर प्यारी ॥",
+          "en": "At dissolution you gather all into yourself. You are Gauri, beloved of Shiva."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "शिव योगी तुम्हरे गुण गावें ।\nब्रह्मा विष्णु तुम्हें नित ध्यावें ॥",
+          "en": "Shiva, Brahma and Vishnu meditate on you."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "रूप सरस्वती को तुम धारा ।\nदे सुबुद्धि ऋषि मुनिन उबारा ॥",
+          "en": "As Saraswati you give wisdom and knowledge."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "धरयो रूप नरसिंह को अम्बा ।\nपरगट भई फाड़कर खम्बा ॥",
+          "en": "You took the form of Narasimha and broke through the pillar."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "रक्षा करि प्रह्लाद बचायो ।\nहिरण्याक्ष को स्वर्ग पठायो ॥",
+          "en": "You protected Prahlada and sent Hiranyakashipu to his end."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "लक्ष्मी रूप धरो जग माहीं ।\nश्री नारायण अंग समाहीं ॥",
+          "en": "As Lakshmi you dwell with Narayana."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "क्षीरसिन्धु में करत विलासा ।\nदयासिन्धु दीजै मन आसा ॥",
+          "en": "You dwell in the ocean of milk and answer the call of the distressed."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "हिंगलाज में तुम्हीं भवानी ।\nमहिमा अमित न जात बखानी ॥",
+          "en": "At Hinglaj you are Bhavani, whose glory is beyond words."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "मातंगी अरु धूमावति माता ।\nभुवनेश्वरी बगला सुख दाता ॥",
+          "en": "Matangi, Dhumavati, Bhuvaneshwari and Bagala are your gracious forms."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "श्री भैरव तारा जग तारिणी ।\nछिन्न भाल भव दुःख निवारिणी ॥",
+          "en": "As Tara and the fierce Mother you take away worldly suffering."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "केहरि वाहन सोह भवानी ।\nलांगुर वीर चलत अगवानी ॥",
+          "en": "You ride a lion, accompanied by brave attendants."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "कर में खप्पर खड्ग विराजै ।\nजाको देख काल डर भाजै ॥",
+          "en": "Your skull bowl and sword inspire awe."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "सोहै अस्त्र और त्रिशूला ।\nजाते उठत शत्रु हिय शूला ॥",
+          "en": "Your weapons are raised against evil."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "नगरकोट में तुम्हीं विराजत ।\nतिहुँलोक में डंका बाजत ॥",
+          "en": "Your fame at Nagarkot resounds through all three worlds."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "शुम्भ निशुम्भ दानव तुम मारे ।\nरक्तबीज शंखन संहारे ॥",
+          "en": "You overcame Shumbha, Nishumbha and Raktabija."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "महिषासुर नृप अति अभिमानी ।\nजेहि अघ भार मही अकुलानी ॥",
+          "en": "The pride of Mahishasura weighed heavily on the earth."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "रूप कराल कालिका धारा ।\nसेन सहित तुम तिहि संहारा ॥",
+          "en": "Mother Kali took a terrible form and defeated him."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "परी गाढ़ सन्तन पर जब जब ।\nभई सहाय मातु तुम तब तब ॥",
+          "en": "Whenever trouble befell the saints you came to their aid."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "अमरपुरी अरु बासव लोका ।\nतब महिमा सब रहें अशोका ॥",
+          "en": "Your name brings comfort in heaven and on earth."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "ज्वाला में है ज्योति तुम्हारी ।\nतुम्हें सदा पूजें नरनारी ॥",
+          "en": "At Jwala your eternal flame is worshipped by all."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "प्रेम भक्ति से जो यश गावें ।\nदुःख दारिद्र निकट नहिं आवें ॥",
+          "en": "Those who sing of you with love find relief from poverty and sorrow."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "ध्यावे तुम्हें जो नर मन लाई ।\nजन्ममरण ताकौ छुटि जाई ॥",
+          "en": "Those who meditate on you wholeheartedly find freedom from rebirth."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "जोगी सुर मुनि कहत पुकारी ।\nयोग न हो बिन शक्ति तुम्हारी ॥",
+          "en": "Yogis, gods and sages seek your power through devotion."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "शंकर आचारज तप कीनो ।\nकाम अरु क्रोध जीति सब लीनो ॥",
+          "en": "Shankaracharya practised austerities and mastered desire and anger."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "निशिदिन ध्यान धरो शंकर को ।\nकाहु काल नहिं सुमिरो तुमको ॥",
+          "en": "He meditated on Shiva but did not remember you."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "शक्ति रूप का मरम न पायो ।\nशक्ति गई तब मन पछितायो ॥",
+          "en": "Without the Mother's power, his own strength failed."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "शरणागत हुई कीर्ति बखानी ।\nजय जय जय जगदम्ब भवानी ॥",
+          "en": "He sought refuge and called out in praise of the Mother."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "भई प्रसन्न आदि जगदम्बा ।\nदई शक्ति नहिं कीन विलम्बा ॥",
+          "en": "Pleased, you restored his strength at once."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "मोको मातु कष्ट अति घेरो ।\nतुम बिन कौन हरै दुःख मेरो ॥",
+          "en": "Mother, I am troubled. You alone give me peace."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "आशा तृष्णा निपट सतावें ।\nमोह मदादिक सब बिनशावें ॥",
+          "en": "Free me from craving, pride and confusion."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "शत्रु नाश कीजै महारानी ।\nसुमिरौं इकचित तुम्हें भवानी ॥",
+          "en": "Protect me from enemies as I remember you with a steady mind."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "करो कृपा हे मातु दयाला ।\nऋद्धिसिद्धि दै करहु निहाला ॥",
+          "en": "Gracious Mother, grant me prosperity and accomplishment."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "जब लगि जिऊँ दया फल पाऊँ ।\nतुम्हरो यश मैं सदा सुनाऊँ ॥",
+          "en": "May I enjoy your grace and sing your glory all my life."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "श्री दुर्गा चालीसा जो कोई गावै ।\nसब सुख भोग परमपद पावै ॥",
+          "en": "The hymn promises happiness and abundance to those who recite it."
+        },
+        {
+          "kind": "chaupai",
+          "hi": "देवीदास शरण निज जानी ।\nकहु कृपा जगदम्ब भवानी ॥",
+          "en": "Devidas seeks shelter with you. Show him compassion, Mother of the world."
         },
         {
           "kind": "doha",
-          "hi": "शरण शरणागत की राखहु, जगदम्बा जग मातु।\nकृपा दृष्टि कीजै सदा, हरहु सकल उत्पात॥",
-          "en": "Protect those who seek your refuge, Mother of the universe; shower your gentle grace and calm every storm."
+          "hi": "शरणागत रक्षा करे,\nभक्त रहे नि:शंक ।\nमैं आया तेरी शरण में,\nमातु लिजिये अंक ॥",
+          "en": "Protect those who take refuge in you. Mother, hold me close."
         }
-      ]
+      ],
+      "textReference": "https://www.bhaktibharat.com/chalisa/shri-durga-chalisa"
     },
     {
       "id": "mantra-gayatri",
       "type": "mantra",
       "order": 1,
-      "god": { "en": "Surya Dev", "hi": "सूर्य देव" },
-      "title": { "en": "Gayatri Mantra", "hi": "गायत्री मंत्र" },
-      "source": { "en": "Rigveda · 3.62.10", "hi": "ऋग्वेद · 3.62.10" },
+      "god": {
+        "en": "Surya Dev",
+        "hi": "सूर्य देव"
+      },
+      "title": {
+        "en": "Gayatri Mantra",
+        "hi": "गायत्री मंत्र"
+      },
+      "source": {
+        "en": "Rigveda · 3.62.10",
+        "hi": "ऋग्वेद · 3.62.10"
+      },
       "cover": "feed/21.webp",
       "stanzas": [
         {
@@ -160,9 +964,18 @@
       "id": "mantra-mahamrityunjaya",
       "type": "mantra",
       "order": 2,
-      "god": { "en": "Lord Shiva", "hi": "भगवान शिव" },
-      "title": { "en": "Mahamrityunjaya Mantra", "hi": "महामृत्युंजय मंत्र" },
-      "source": { "en": "Rigveda · 7.59.12", "hi": "ऋग्वेद · 7.59.12" },
+      "god": {
+        "en": "Lord Shiva",
+        "hi": "भगवान शिव"
+      },
+      "title": {
+        "en": "Mahamrityunjaya Mantra",
+        "hi": "महामृत्युंजय मंत्र"
+      },
+      "source": {
+        "en": "Rigveda · 7.59.12",
+        "hi": "ऋग्वेद · 7.59.12"
+      },
       "cover": "feed/02.webp",
       "stanzas": [
         {
@@ -176,9 +989,18 @@
       "id": "mantra-ganesh",
       "type": "mantra",
       "order": 3,
-      "god": { "en": "Shri Ganesha", "hi": "श्री गणेश" },
-      "title": { "en": "Ganesh Vandana", "hi": "गणेश वंदना" },
-      "source": { "en": "Traditional", "hi": "पारंपरिक" },
+      "god": {
+        "en": "Shri Ganesha",
+        "hi": "श्री गणेश"
+      },
+      "title": {
+        "en": "Ganesh Vandana",
+        "hi": "गणेश वंदना"
+      },
+      "source": {
+        "en": "Traditional",
+        "hi": "पारंपरिक"
+      },
       "cover": "feed/03.webp",
       "stanzas": [
         {
@@ -192,90 +1014,270 @@
       "id": "aarti-ganesh",
       "type": "aarti",
       "order": 1,
-      "god": { "en": "Shri Ganesha", "hi": "श्री गणेश" },
-      "title": { "en": "Jai Ganesh Deva", "hi": "जय गणेश देवा" },
-      "source": { "en": "Ganesh Aarti", "hi": "गणेश आरती" },
+      "god": {
+        "en": "Shri Ganesha",
+        "hi": "श्री गणेश"
+      },
+      "title": {
+        "en": "Jai Ganesh Deva",
+        "hi": "जय गणेश देवा"
+      },
+      "source": {
+        "en": "Ganesh Aarti",
+        "hi": "गणेश आरती"
+      },
       "cover": "feed/20.webp",
       "stanzas": [
         {
           "kind": "stanza",
-          "hi": "जय गणेश, जय गणेश, जय गणेश देवा।\nमाता जाकी पार्वती, पिता महादेवा॥",
-          "en": "Victory to Lord Ganesha, whose mother is Parvati and whose father is Mahadeva."
+          "hi": "जय गणेश जय गणेश,\nजय गणेश देवा ।\nमाता जाकी पार्वती,\nपिता महादेवा ॥",
+          "en": "Glory to Ganesha, son of Parvati and Mahadeva."
         },
         {
           "kind": "stanza",
-          "hi": "एकदन्त दयावन्त, चार भुजा धारी।\nमाथे पर तिलक सोहे, मूसे की सवारी॥",
-          "en": "Single-tusked, compassionate, four-armed Lord; a sacred tilak adorns your forehead as you ride upon the mouse."
+          "hi": "एक दंत दयावंत,\nचार भुजा धारी ।\nमाथे सिंदूर सोहे,\nमूसे की सवारी ॥\nजय गणेश जय गणेश,\nजय गणेश देवा ।\nमाता जाकी पार्वती,\nपिता महादेवा ॥",
+          "en": "One tusk, four arms, vermilion on your brow and a mouse to ride. Glory to Ganesha."
         },
         {
           "kind": "stanza",
-          "hi": "अंधन को आँख देत, कोढ़िन को काया।\nबांझन को पुत्र देत, निर्धन को माया॥",
-          "en": "You grant sight to the blind, healing to the frail, joy to every home, and abundance to the needy."
+          "hi": "पान चढ़े फल चढ़े,\nऔर चढ़े मेवा ।\nलड्डुअन का भोग लगे,\nसंत करें सेवा ॥\nजय गणेश जय गणेश,\nजय गणेश देवा ।\nमाता जाकी पार्वती,\nपिता महादेवा ॥",
+          "en": "Devotees offer betel, flowers and laddus in your honour."
+        },
+        {
+          "kind": "stanza",
+          "hi": "अंधन को आंख देत,\nकोढ़िन को काया ।\nबांझन को पुत्र देत,\nनिर्धन को माया ॥\nजय गणेश जय गणेश,\nजय गणेश देवा ।\nमाता जाकी पार्वती,\nपिता महादेवा ॥",
+          "en": "Those longing for sight, health, children or a livelihood come to you in hope."
+        },
+        {
+          "kind": "stanza",
+          "hi": "'सूर' श्याम शरण आए,\nसफल कीजे सेवा ।\nमाता जाकी पार्वती,\nपिता महादेवा ॥\nजय गणेश जय गणेश,\nजय गणेश देवा ।\nमाता जाकी पार्वती,\nपिता महादेवा ॥",
+          "en": "The poet seeks your shelter and asks you to accept this service."
+        },
+        {
+          "kind": "stanza",
+          "hi": "दीनन की लाज रखो,\nशंभु सुतकारी ।\nकामना को पूर्ण करो,\nजाऊं बलिहारी ॥\nजय गणेश जय गणेश,\nजय गणेश देवा ।\nमाता जाकी पार्वती,\nपिता महादेवा ॥",
+          "en": "Protect the humble, son of Shiva. I give myself to you and ask for your blessing."
         }
-      ]
+      ],
+      "textReference": "https://www.bhaktibharat.com/aarti/shri-ganesh-ji-aarti-in-hindi-english"
     },
     {
       "id": "aarti-jagdish",
       "type": "aarti",
       "order": 2,
-      "god": { "en": "Lord Vishnu", "hi": "भगवान विष्णु" },
-      "title": { "en": "Om Jai Jagdish Hare", "hi": "ॐ जय जगदीश हरे" },
-      "source": { "en": "Evening Aarti", "hi": "संध्या आरती" },
+      "god": {
+        "en": "Lord Vishnu",
+        "hi": "भगवान विष्णु"
+      },
+      "title": {
+        "en": "Om Jai Jagdish Hare",
+        "hi": "ॐ जय जगदीश हरे"
+      },
+      "source": {
+        "en": "Evening Aarti",
+        "hi": "संध्या आरती"
+      },
       "cover": "feed/13.webp",
       "stanzas": [
         {
           "kind": "stanza",
-          "hi": "ॐ जय जगदीश हरे, स्वामी जय जगदीश हरे।\nभक्त जनों के संकट, क्षण में दूर करे॥",
-          "en": "Om, victory to the Lord of the Universe, who removes the troubles of devotees in an instant."
+          "hi": "ॐ जय जगदीश हरे,\nस्वामी जय जगदीश हरे ।\nभक्त जनों के संकट,\nदास जनों के संकट,\nक्षण में दूर करे ॥",
+          "en": "Glory to the Lord of the universe, who eases devotees' troubles in a moment."
         },
         {
           "kind": "stanza",
-          "hi": "जो ध्यावे फल पावे, दुःख बिनसे मन का।\nसुख सम्पत्ति घर आवे, कष्ट मिटे तन का॥",
-          "en": "Whoever meditates on you receives peace; sorrow leaves the mind, and harmony fills the home."
+          "hi": "जो ध्यावे फल पावे,\nदुःख बिनसे मन का,\nस्वामी दुःख बिनसे मन का ।\nसुख सम्पति घर आवे,\nसुख सम्पति घर आवे,\nकष्ट मिटे तन का ॥\nॐ जय जगदीश हरे ॥",
+          "en": "Those who meditate on you find peace at home and relief from distress."
+        },
+        {
+          "kind": "stanza",
+          "hi": "मात पिता तुम मेरे,\nशरण गहूं किसकी,\nस्वामी शरण गहूं मैं किसकी ।\nतुम बिन और न दूजा,\nतुम बिन और न दूजा,\nआस करूं मैं जिसकी ॥\nॐ जय जगदीश हरे ॥",
+          "en": "You are my mother and father. Where else could I turn for help?"
+        },
+        {
+          "kind": "stanza",
+          "hi": "तुम पूरण परमात्मा,\nतुम अन्तर्यामी,\nस्वामी तुम अन्तर्यामी ।\nपारब्रह्म परमेश्वर,\nपारब्रह्म परमेश्वर,\nतुम सब के स्वामी ॥\nॐ जय जगदीश हरे ॥",
+          "en": "You are the supreme spirit within all beings, the guide of creation."
+        },
+        {
+          "kind": "stanza",
+          "hi": "तुम करुणा के सागर,\nतुम पालनकर्ता,\nस्वामी तुम पालनकर्ता ।\nमैं मूरख फलकामी,\nमैं सेवक तुम स्वामी,\nकृपा करो भर्ता॥\nॐ जय जगदीश हरे ॥",
+          "en": "Ocean of compassion, I am your servant. Care for me, Lord."
+        },
+        {
+          "kind": "stanza",
+          "hi": "तुम हो एक अगोचर,\nसबके प्राणपति,\nस्वामी सबके प्राणपति ।\nकिस विधि मिलूं दयामय,\nकिस विधि मिलूं दयामय,\nतुमको मैं कुमति ॥\nॐ जय जगदीश हरे ॥",
+          "en": "You are unseen and beyond our grasp. How can I, with so little understanding, reach you?"
+        },
+        {
+          "kind": "stanza",
+          "hi": "दीन-बन्धु दुःख-हर्ता,\nठाकुर तुम मेरे,\nस्वामी रक्षक तुम मेरे ।\nअपने हाथ उठाओ,\nअपने शरण लगाओ,\nद्वार पड़ा तेरे ॥\nॐ जय जगदीश हरे ॥",
+          "en": "Friend of the poor and remover of distress, I stand at your door seeking refuge."
+        },
+        {
+          "kind": "stanza",
+          "hi": "विषय-विकार मिटाओ,\nपाप हरो देवा,\nस्वामी पाप(कष्ट) हरो देवा ।\nश्रद्धा भक्ति बढ़ाओ,\nश्रद्धा भक्ति बढ़ाओ,\nसन्तन की सेवा ॥\nॐ जय जगदीश हरे ॥",
+          "en": "Free me from harmful desires and wrongdoing. Deepen my faith and help me serve the saints."
+        },
+        {
+          "kind": "stanza",
+          "hi": "ॐ जय जगदीश हरे,\nस्वामी जय जगदीश हरे ।\nभक्त जनों के संकट,\nदास जनों के संकट,\nक्षण में दूर करे ॥",
+          "en": "Glory to the Lord of the universe, who eases devotees' troubles in a moment."
         }
-      ]
+      ],
+      "textReference": "https://www.bhaktibharat.com/aarti/om-jai-jagdish-hare"
     },
     {
       "id": "aarti-hanuman",
       "type": "aarti",
       "order": 3,
-      "god": { "en": "Shri Hanuman", "hi": "श्री हनुमान" },
-      "title": { "en": "Aarti Keeje Hanuman Lala Ki", "hi": "आरती कीजै हनुमान लला की" },
-      "source": { "en": "Hanuman Aarti", "hi": "हनुमान आरती" },
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Aarti Keeje Hanuman Lala Ki",
+        "hi": "आरती कीजै हनुमान लला की"
+      },
+      "source": {
+        "en": "Hanuman Aarti",
+        "hi": "हनुमान आरती"
+      },
       "cover": "feed/04.webp",
       "stanzas": [
         {
-          "kind": "stanza",
-          "hi": "आरती कीजै हनुमान लला की। दुष्ट दलन रघुनाथ कला की॥\nजाके बल से गिरिवर काँपै। रोग दोष जाके निकट न झाँपै॥",
-          "en": "Perform the aarti of beloved Hanuman, embodiment of Shri Ram’s grace, before whose strength mountains tremble and illness dare not approach."
+          "kind": "mantra",
+          "hi": "मनोजवं मारुततुल्यवेगं\nजितेन्द्रियं बुद्धिमतां वरिष्ठम्।\nवातात्मजं वानरयूथमुख्यं\nश्रीरामदूतं शरणं प्रपद्ये॥",
+          "en": "I seek refuge in Rama's messenger, swift as thought and wind, master of his senses and wise leader of the vanaras."
         },
         {
           "kind": "stanza",
-          "hi": "लंक विध्वंस कीन्ह रघुराई। तुलसीदास स्वामी कीर्ति गाई॥",
-          "en": "Serving Shri Ram with fearless devotion, Tulsidas sings the glory of his Lord."
+          "hi": "आरती कीजै हनुमान लला की ।\nदुष्ट दलन रघुनाथ कला की ॥",
+          "en": "Offer the lamp to beloved Hanuman, who defeated evil in Rama's service."
+        },
+        {
+          "kind": "stanza",
+          "hi": "जाके बल से गिरवर काँपे ।\nरोग-दोष जाके निकट न झाँके ॥\nअंजनि पुत्र महा बलदाई ।\nसंतन के प्रभु सदा सहाई ॥\nआरती कीजै हनुमान लला की ।\nदुष्ट दलन रघुनाथ कला की ॥",
+          "en": "Anjana's mighty son protects the saints and is invoked in sickness and distress."
+        },
+        {
+          "kind": "stanza",
+          "hi": "दे वीरा रघुनाथ पठाए ।\nलंका जारि सिया सुधि लाये ॥\nलंका सो कोट समुद्र सी खाई ।\nजात पवनसुत बार न लाई ॥\nआरती कीजै हनुमान लला की ।\nदुष्ट दलन रघुनाथ कला की ॥",
+          "en": "Sent by Rama, he crossed the ocean, burned Lanka and returned with news of Sita."
+        },
+        {
+          "kind": "stanza",
+          "hi": "लंका जारि असुर संहारे ।\nसियाराम जी के काज सँवारे ॥\nलक्ष्मण मुर्छित पड़े सकारे ।\nलाये संजिवन प्राण उबारे ॥\nआरती कीजै हनुमान लला की ।\nदुष्ट दलन रघुनाथ कला की ॥",
+          "en": "He found Sita and brought the life-restoring herb to save Lakshmana."
+        },
+        {
+          "kind": "stanza",
+          "hi": "पैठि पताल तोरि जमकारे ।\nअहिरावण की भुजा उखारे ॥\nबाईं भुजा असुर दल मारे ।\nदाहिने भुजा संतजन तारे ॥\nआरती कीजै हनुमान लला की ।\nदुष्ट दलन रघुनाथ कला की ॥",
+          "en": "In the depths he overcame Ahiravana. His arms defeat evil and protect the good."
+        },
+        {
+          "kind": "stanza",
+          "hi": "सुर-नर-मुनि जन आरती उतरें ।\nजय जय जय हनुमान उचारें ॥\nकंचन थार कपूर लौ छाई ।\nआरती करत अंजना माई ॥\nआरती कीजै हनुमान लला की ।\nदुष्ट दलन रघुनाथ कला की ॥",
+          "en": "Gods, people and sages sing his praise as Mother Anjana waves camphor on a golden tray."
+        },
+        {
+          "kind": "stanza",
+          "hi": "जो हनुमानजी की आरती गावे ।\nबसहिं बैकुंठ परम पद पावे ॥\nलंक विध्वंस किये रघुराई ।\nतुलसीदास स्वामी कीर्ति गाई ॥\nआरती कीजै हनुमान लला की ।\nदुष्ट दलन रघुनाथ कला की ॥",
+          "en": "Tulsidas sings of Hanuman's service to Rama and the joy awaiting those who offer this prayer."
         }
-      ]
+      ],
+      "textReference": "https://www.bhaktibharat.com/aarti/shri-hanuman-ji-ki-aarti"
     },
     {
       "id": "aarti-durga",
       "type": "aarti",
       "order": 4,
-      "god": { "en": "Maa Durga", "hi": "माँ दुर्गा" },
-      "title": { "en": "Jai Ambe Gauri", "hi": "जय अम्बे गौरी" },
-      "source": { "en": "Durga Aarti", "hi": "दुर्गा आरती" },
+      "god": {
+        "en": "Maa Durga",
+        "hi": "माँ दुर्गा"
+      },
+      "title": {
+        "en": "Jai Ambe Gauri",
+        "hi": "जय अम्बे गौरी"
+      },
+      "source": {
+        "en": "Durga Aarti",
+        "hi": "दुर्गा आरती"
+      },
       "cover": "feed/06.webp",
       "stanzas": [
         {
           "kind": "stanza",
-          "hi": "जय अम्बे गौरी, मैया जय श्यामा गौरी।\nतुमको निशदिन ध्यावत, हरि ब्रह्मा शिव री॥",
-          "en": "Victory to Mother Ambe Gauri, upon whom Vishnu, Brahma, and Shiva meditate day and night."
+          "hi": "जय अम्बे गौरी,\nमैया जय श्यामा गौरी ।\nतुमको निशदिन ध्यावत,\nहरि ब्रह्मा शिवरी ॥",
+          "en": "Glory to Mother Amba, radiant Gauri and dark Shyama, whom Vishnu, Brahma and Shiva adore."
         },
         {
           "kind": "stanza",
-          "hi": "माँग सिंदूर विराजत, टीको मृगमद को।\nउज्ज्वल से दोउ नैना, चन्द्रवदन नीको॥",
-          "en": "Adorned with sacred vermilion and a serene moon-like face, your radiant eyes bless all creation."
+          "hi": "मांग सिंदूर विराजत,\nटीको मृगमद को ।\nउज्ज्वल से दोउ नैना,\nचंद्रवदन नीको ॥\nॐ जय अम्बे गौरी ॥",
+          "en": "Vermilion, a bright forehead mark and shining eyes adorn your moonlike face."
+        },
+        {
+          "kind": "stanza",
+          "hi": "कनक समान कलेवर,\nरक्ताम्बर राजै ।\nरक्तपुष्प गल माला,\nकंठन पर साजै ॥\nॐ जय अम्बे गौरी ॥",
+          "en": "Your golden form is clothed in red and crowned with flowers."
+        },
+        {
+          "kind": "stanza",
+          "hi": "केहरि वाहन राजत,\nखड्ग खप्पर धारी ।\nसुर-नर-मुनिजन सेवत,\nतिनके दुखहारी ॥\nॐ जय अम्बे गौरी ॥",
+          "en": "You ride a lion with weapons ready to protect your devotees."
+        },
+        {
+          "kind": "stanza",
+          "hi": "कानन कुण्डल शोभित,\nनासाग्रे मोती ।\nकोटिक चंद्र दिवाकर,\nसम राजत ज्योती ॥\nॐ जय अम्बे गौरी ॥",
+          "en": "Earrings and pearls shine around your face like countless suns and moons."
+        },
+        {
+          "kind": "stanza",
+          "hi": "शुंभ-निशुंभ बिदारे,\nमहिषासुर घाती ।\nधूम्र विलोचन नैना,\nनिशदिन मदमाती ॥\nॐ जय अम्बे गौरी ॥",
+          "en": "You overcame Shumbha, Nishumbha and Mahisha, your fierce gaze driving fear away."
+        },
+        {
+          "kind": "stanza",
+          "hi": "चण्ड-मुण्ड संहारे,\nशोणित बीज हरे ।\nमधु-कैटभ दोउ मारे,\nसुर भयहीन करे ॥\nॐ जय अम्बे गौरी ॥",
+          "en": "You defeated Chanda, Munda and Raktabija, bringing courage to the gods."
+        },
+        {
+          "kind": "stanza",
+          "hi": "ब्रह्माणी, रूद्राणी,\nतुम कमला रानी ।\nआगम निगम बखानी,\nतुम शिव पटरानी ॥\nॐ जय अम्बे गौरी ॥",
+          "en": "Brahmani, Rudrani and Kamala are your forms. The sacred texts praise you."
+        },
+        {
+          "kind": "stanza",
+          "hi": "चौंसठ योगिनी मंगल गावत,\nनृत्य करत भैरों ।\nबाजत ताल मृदंगा,\nअरू बाजत डमरू ॥\nॐ जय अम्बे गौरी ॥",
+          "en": "The sixty-four yoginis sing blessings as Shiva dances to the drums."
+        },
+        {
+          "kind": "stanza",
+          "hi": "तुम ही जग की माता,\nतुम ही हो भरता,\nभक्तन की दुख हरता ।\nसुख संपति करता ॥\nॐ जय अम्बे गौरी ॥",
+          "en": "Mother of all, you nourish the world and ease sorrow."
+        },
+        {
+          "kind": "stanza",
+          "hi": "भुजा चार अति शोभित,\nवर मुद्रा धारी । [खड्ग खप्पर धारी]\nमनवांछित फल पावत,\nसेवत नर नारी ॥\nॐ जय अम्बे गौरी ॥",
+          "en": "Your four arms grant blessings. All who wish for happiness worship you."
+        },
+        {
+          "kind": "stanza",
+          "hi": "कंचन थाल विराजत,\nअगर कपूर बाती ।\nश्रीमालकेतु में राजत,\nकोटि रतन ज्योती ॥\nॐ जय अम्बे गौरी ॥",
+          "en": "A golden tray holds incense and camphor. Light shines from the lamp."
+        },
+        {
+          "kind": "stanza",
+          "hi": "श्री अंबेजी की आरति,\nजो कोइ नर गावे ।\nकहत शिवानंद स्वामी,\nसुख-संपति पावे ॥\nॐ जय अम्बे गौरी ॥",
+          "en": "Shivananda sings of the happiness and prosperity of those who offer this prayer."
+        },
+        {
+          "kind": "stanza",
+          "hi": "जय अम्बे गौरी,\nमैया जय श्यामा गौरी ।\nतुमको निशदिन ध्यावत,\nहरि ब्रह्मा शिवरी ॥",
+          "en": "Glory to Mother Amba, radiant Gauri and dark Shyama, whom Vishnu, Brahma and Shiva adore."
         }
-      ]
+      ],
+      "textReference": "https://www.bhaktibharat.com/aarti/jai-ambe-gauri-maiya-jai-shyama-gauri"
     }
   ]
 }
