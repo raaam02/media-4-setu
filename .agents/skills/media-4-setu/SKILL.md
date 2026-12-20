@@ -5,6 +5,8 @@ description: Manage and validate devotional feed images, story covers, and deity
 
 # media-4-setu Workflow
 
+Daily feed artwork and posts are limited to Krishna, Ram, Shiv and Hanuman. Set the category field in feed/posts.json to krishna, ram, shiv or hanuman. Group Bal Krishna and Radha Krishna under Krishna, Sita Ram under Ram, and Shiv Parvati under Shiv. Only generate other deity artwork for a specific story, Chalisa, Aarti or other library entry. Keep those assets outside the Daily feed.
+
 Use this skill when adding, updating, or validating images and manifests in `media-4-setu`.
 
 ## Image Standards

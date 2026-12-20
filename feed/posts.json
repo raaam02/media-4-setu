@@ -1,10 +1,16 @@
 {
-  "v": 1,
+  "v": 2,
   "items": [
     {
       "id": "radha-krishna-vrindavan-glow",
-      "god": { "en": "Radha Krishna", "hi": "राधा कृष्ण" },
-      "title": { "en": "Divine Flute at Dusk", "hi": "संध्या की मुरली" },
+      "god": {
+        "en": "Radha Krishna",
+        "hi": "राधा कृष्ण"
+      },
+      "title": {
+        "en": "Divine Flute at Dusk",
+        "hi": "संध्या की मुरली"
+      },
       "desc": {
         "en": "Where the flute plays, every heart finds stillness and love.",
         "hi": "जहाँ मुरली बजती है, वहाँ हर मन को शांति और प्रेम मिलता है।"
@@ -12,12 +18,23 @@
       "file": "feed/01.webp",
       "thumb": "feed/01_t.webp",
       "aspectRatio": 0.8,
-      "tags": ["radha", "krishna", "status"]
+      "tags": [
+        "radha",
+        "krishna",
+        "status"
+      ],
+      "category": "krishna"
     },
     {
       "id": "shiva-adiyogi-cosmos",
-      "god": { "en": "Lord Shiva", "hi": "भगवान शिव" },
-      "title": { "en": "Calm of Mahadev", "hi": "महादेव की शांति" },
+      "god": {
+        "en": "Lord Shiva",
+        "hi": "भगवान शिव"
+      },
+      "title": {
+        "en": "Calm of Mahadev",
+        "hi": "महादेव की शांति"
+      },
       "desc": {
         "en": "In the stillness of meditation, the universe rests within.",
         "hi": "ध्यान की गहराई में पूरा ब्रह्मांड शांत हो जाता है।"
@@ -25,25 +42,23 @@
       "file": "feed/02.webp",
       "thumb": "feed/02_t.webp",
       "aspectRatio": 0.8,
-      "tags": ["shiva", "mahadev", "status"]
-    },
-    {
-      "id": "ganesha-golden-lotus",
-      "god": { "en": "Shri Ganesha", "hi": "श्री गणेश" },
-      "title": { "en": "Auspicious Beginnings", "hi": "शुभ आरंभ" },
-      "desc": {
-        "en": "May every new path open with wisdom, grace, and peace.",
-        "hi": "हर नई शुरुआत ज्ञान, कृपा और शांति के साथ हो।"
-      },
-      "file": "feed/03.webp",
-      "thumb": "feed/03_t.webp",
-      "aspectRatio": 0.8,
-      "tags": ["ganesha", "ganpati", "status"]
+      "tags": [
+        "shiva",
+        "mahadev",
+        "status"
+      ],
+      "category": "shiv"
     },
     {
       "id": "hanuman-sunrise-bhakti",
-      "god": { "en": "Shri Hanuman", "hi": "श्री हनुमान" },
-      "title": { "en": "Strength in Devotion", "hi": "भक्ति की शक्ति" },
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Strength in Devotion",
+        "hi": "भक्ति की शक्ति"
+      },
       "desc": {
         "en": "Fear fades away when Ram resides in the heart.",
         "hi": "जब हृदय में राम हों, तो हर भय दूर हो जाता है।"
@@ -51,12 +66,23 @@
       "file": "feed/04.webp",
       "thumb": "feed/04_t.webp",
       "aspectRatio": 0.8,
-      "tags": ["hanuman", "bajrangbali", "status"]
+      "tags": [
+        "hanuman",
+        "bajrangbali",
+        "status"
+      ],
+      "category": "hanuman"
     },
     {
       "id": "sita-ram-ayodhya-light",
-      "god": { "en": "Sita Ram", "hi": "सीता राम" },
-      "title": { "en": "Path of Dharma", "hi": "धर्म का प्रकाश" },
+      "god": {
+        "en": "Sita Ram",
+        "hi": "सीता राम"
+      },
+      "title": {
+        "en": "Path of Dharma",
+        "hi": "धर्म का प्रकाश"
+      },
       "desc": {
         "en": "Truth, kindness, and quiet courage light every step.",
         "hi": "सत्य, करुणा और धैर्य हर राह को रोशन करते हैं।"
@@ -64,51 +90,23 @@
       "file": "feed/05.webp",
       "thumb": "feed/05_t.webp",
       "aspectRatio": 0.8,
-      "tags": ["ram", "sita", "status"]
-    },
-    {
-      "id": "maa-durga-radiant-shakti",
-      "god": { "en": "Maa Durga", "hi": "माँ दुर्गा" },
-      "title": { "en": "Grace & Courage", "hi": "शक्ति और करुणा" },
-      "desc": {
-        "en": "A mother’s protection is gentle yet unshakable.",
-        "hi": "माँ की रक्षा कोमल भी है और अडिग भी।"
-      },
-      "file": "feed/06.webp",
-      "thumb": "feed/06_t.webp",
-      "aspectRatio": 0.8,
-      "tags": ["durga", "devi", "status"]
-    },
-    {
-      "id": "maa-lakshmi-diya-lotus",
-      "god": { "en": "Maa Lakshmi", "hi": "माँ लक्ष्मी" },
-      "title": { "en": "Abundance of Peace", "hi": "शुभ समृद्धि" },
-      "desc": {
-        "en": "Gratitude invites light and serenity into every home.",
-        "hi": "कृतज्ञता हर घर में उजाला और सुख लाती है।"
-      },
-      "file": "feed/07.webp",
-      "thumb": "feed/07_t.webp",
-      "aspectRatio": 0.8,
-      "tags": ["lakshmi", "lotus", "status"]
-    },
-    {
-      "id": "maa-saraswati-veena-dawn",
-      "god": { "en": "Maa Saraswati", "hi": "माँ सरस्वती" },
-      "title": { "en": "Melody of Wisdom", "hi": "ज्ञान की वीणा" },
-      "desc": {
-        "en": "Clarity of thought and gentle speech are true blessings.",
-        "hi": "निर्मल विचार और मधुर वाणी ही सच्चा वरदान हैं।"
-      },
-      "file": "feed/08.webp",
-      "thumb": "feed/08_t.webp",
-      "aspectRatio": 0.8,
-      "tags": ["saraswati", "wisdom", "status"]
+      "tags": [
+        "ram",
+        "sita",
+        "status"
+      ],
+      "category": "ram"
     },
     {
       "id": "bal-krishna-makhan-joy",
-      "god": { "en": "Bal Krishna", "hi": "बाल कृष्ण" },
-      "title": { "en": "Innocent Joy", "hi": "माखन चोर की मुस्कान" },
+      "god": {
+        "en": "Bal Krishna",
+        "hi": "बाल कृष्ण"
+      },
+      "title": {
+        "en": "Innocent Joy",
+        "hi": "माखन चोर की मुस्कान"
+      },
       "desc": {
         "en": "Keep a childlike smile alive through every season.",
         "hi": "हर परिस्थिति में बालपन की निश्छल मुस्कान बनाए रखें।"
@@ -116,25 +114,23 @@
       "file": "feed/09.webp",
       "thumb": "feed/09_t.webp",
       "aspectRatio": 0.8,
-      "tags": ["krishna", "kanha", "cartoon"]
-    },
-    {
-      "id": "bal-ganesha-cute-modak",
-      "god": { "en": "Bal Ganesha", "hi": "बाल गणेश" },
-      "title": { "en": "Sweet Blessings", "hi": "मोदक और मंगल" },
-      "desc": {
-        "en": "Small moments of joy make the day sacred.",
-        "hi": "खुशी के छोटे-छोटे पल ही दिन को पावन बनाते हैं।"
-      },
-      "file": "feed/10.webp",
-      "thumb": "feed/10_t.webp",
-      "aspectRatio": 0.8,
-      "tags": ["ganesha", "cartoon", "status"]
+      "tags": [
+        "krishna",
+        "kanha",
+        "cartoon"
+      ],
+      "category": "krishna"
     },
     {
       "id": "krishna-peacock-feather-moon",
-      "god": { "en": "Shri Krishna", "hi": "श्री कृष्ण" },
-      "title": { "en": "Moonlit Bansuri", "hi": "चाँदनी में मुरली" },
+      "god": {
+        "en": "Shri Krishna",
+        "hi": "श्री कृष्ण"
+      },
+      "title": {
+        "en": "Moonlit Bansuri",
+        "hi": "चाँदनी में मुरली"
+      },
       "desc": {
         "en": "Let go of worry and trust the rhythm of life.",
         "hi": "चिंता छोड़कर जीवन की लय पर भरोसा रखें।"
@@ -142,12 +138,23 @@
       "file": "feed/11.webp",
       "thumb": "feed/11_t.webp",
       "aspectRatio": 0.8,
-      "tags": ["krishna", "night", "status"]
+      "tags": [
+        "krishna",
+        "night",
+        "status"
+      ],
+      "category": "krishna"
     },
     {
       "id": "shiva-parvati-kailash-dawn",
-      "god": { "en": "Shiv Parvati", "hi": "शिव पार्वती" },
-      "title": { "en": "Harmony at Kailash", "hi": "कैलाश की पावन छवि" },
+      "god": {
+        "en": "Shiv Parvati",
+        "hi": "शिव पार्वती"
+      },
+      "title": {
+        "en": "Harmony at Kailash",
+        "hi": "कैलाश की पावन छवि"
+      },
       "desc": {
         "en": "Devotion and patience together bring inner wholeness.",
         "hi": "श्रद्धा और धैर्य मिलकर जीवन को पूर्ण बनाते हैं।"
@@ -155,38 +162,23 @@
       "file": "feed/12.webp",
       "thumb": "feed/12_t.webp",
       "aspectRatio": 0.8,
-      "tags": ["shiva", "parvati", "status"]
-    },
-    {
-      "id": "shri-vishnu-sheshnag-ocean",
-      "god": { "en": "Lord Vishnu", "hi": "भगवान विष्णु" },
-      "title": { "en": "Keeper of Peace", "hi": "विश्व के पालक" },
-      "desc": {
-        "en": "Even in deep waters, calm faith keeps us afloat.",
-        "hi": "गहरे सागर में भी शांत विश्वास हमें थामे रखता है।"
-      },
-      "file": "feed/13.webp",
-      "thumb": "feed/13_t.webp",
-      "aspectRatio": 0.8,
-      "tags": ["vishnu", "narayana", "status"]
-    },
-    {
-      "id": "sai-baba-shirdi-light",
-      "god": { "en": "Sai Baba", "hi": "साईं बाबा" },
-      "title": { "en": "Faith & Patience", "hi": "श्रद्धा और सबूरी" },
-      "desc": {
-        "en": "Trust in time and keep a gentle heart.",
-        "hi": "समय पर भरोसा रखें और मन को कोमल बनाए रखें।"
-      },
-      "file": "feed/14.webp",
-      "thumb": "feed/14_t.webp",
-      "aspectRatio": 0.8,
-      "tags": ["sai", "saburi", "status"]
+      "tags": [
+        "shiva",
+        "parvati",
+        "status"
+      ],
+      "category": "shiv"
     },
     {
       "id": "hanuman-ram-name-heart",
-      "god": { "en": "Shri Hanuman", "hi": "श्री हनुमान" },
-      "title": { "en": "Selfless Service", "hi": "निःस्वार्थ सेवा" },
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Selfless Service",
+        "hi": "निःस्वार्थ सेवा"
+      },
       "desc": {
         "en": "True strength is humble and always ready to serve.",
         "hi": "सच्ची शक्ति विनम्र होती है और सेवा के लिए तत्पर रहती है।"
@@ -194,25 +186,23 @@
       "file": "feed/15.webp",
       "thumb": "feed/15_t.webp",
       "aspectRatio": 0.8,
-      "tags": ["hanuman", "seva", "status"]
-    },
-    {
-      "id": "radha-rani-flowers-barsana",
-      "god": { "en": "Shri Radha", "hi": "श्री राधा" },
-      "title": { "en": "Pure Devotion", "hi": "राधा नाम की मिठास" },
-      "desc": {
-        "en": "One sincere chant softens the heaviest day.",
-        "hi": "सच्चे मन से लिया एक नाम भी दिन को हल्का कर देता है।"
-      },
-      "file": "feed/16.webp",
-      "thumb": "feed/16_t.webp",
-      "aspectRatio": 0.8,
-      "tags": ["radha", "barsana", "status"]
+      "tags": [
+        "hanuman",
+        "seva",
+        "status"
+      ],
+      "category": "hanuman"
     },
     {
       "id": "shiva-trishul-ganga-flow",
-      "god": { "en": "Lord Shiva", "hi": "भगवान शिव" },
-      "title": { "en": "Sacred Ganga", "hi": "जटा में गंगा" },
+      "god": {
+        "en": "Lord Shiva",
+        "hi": "भगवान शिव"
+      },
+      "title": {
+        "en": "Sacred Ganga",
+        "hi": "जटा में गंगा"
+      },
       "desc": {
         "en": "Flow gently past obstacles like the sacred river.",
         "hi": "पवित्र नदी की तरह हर बाधा को शांत भाव से पार करें।"
@@ -220,12 +210,23 @@
       "file": "feed/17.webp",
       "thumb": "feed/17_t.webp",
       "aspectRatio": 0.8,
-      "tags": ["shiva", "ganga", "status"]
+      "tags": [
+        "shiva",
+        "ganga",
+        "status"
+      ],
+      "category": "shiv"
     },
     {
       "id": "ram-dhanush-golden-sunrise",
-      "god": { "en": "Shri Rama", "hi": "श्री राम" },
-      "title": { "en": "Steadfast Heart", "hi": "मर्यादा का तेज" },
+      "god": {
+        "en": "Shri Rama",
+        "hi": "श्री राम"
+      },
+      "title": {
+        "en": "Steadfast Heart",
+        "hi": "मर्यादा का तेज"
+      },
       "desc": {
         "en": "Stand firm in kindness even when tested.",
         "hi": "कठिन समय में भी मर्यादा और करुणा न छोड़ें।"
@@ -233,12 +234,23 @@
       "file": "feed/18.webp",
       "thumb": "feed/18_t.webp",
       "aspectRatio": 0.8,
-      "tags": ["rama", "ayodhya", "status"]
+      "tags": [
+        "rama",
+        "ayodhya",
+        "status"
+      ],
+      "category": "ram"
     },
     {
       "id": "krishna-arjuna-geeta-light",
-      "god": { "en": "Shri Krishna", "hi": "श्री कृष्ण" },
-      "title": { "en": "Light of the Gita", "hi": "गीता का प्रकाश" },
+      "god": {
+        "en": "Shri Krishna",
+        "hi": "श्री कृष्ण"
+      },
+      "title": {
+        "en": "Light of the Gita",
+        "hi": "गीता का प्रकाश"
+      },
       "desc": {
         "en": "Do your duty with a calm mind and an open heart.",
         "hi": "शांत मन और समर्पित भाव से अपना कर्म करें।"
@@ -246,51 +258,23 @@
       "file": "feed/19.webp",
       "thumb": "feed/19_t.webp",
       "aspectRatio": 0.8,
-      "tags": ["krishna", "gita", "status"]
-    },
-    {
-      "id": "ganesha-neon-aarti-glow",
-      "god": { "en": "Shri Ganesha", "hi": "श्री गणेश" },
-      "title": { "en": "Evening Aarti", "hi": "संध्या आरती" },
-      "desc": {
-        "en": "Light a lamp within and obstacles turn into steps.",
-        "hi": "मन में श्रद्धा का दीप जलाएँ, हर बाधा राह बन जाएगी।"
-      },
-      "file": "feed/20.webp",
-      "thumb": "feed/20_t.webp",
-      "aspectRatio": 0.8,
-      "tags": ["ganesha", "aarti", "status"]
-    },
-    {
-      "id": "surya-dev-morning-chariot",
-      "god": { "en": "Surya Dev", "hi": "सूर्य देव" },
-      "title": { "en": "First Light", "hi": "प्रातः वंदन" },
-      "desc": {
-        "en": "Greet each sunrise with gratitude and fresh energy.",
-        "hi": "हर सूर्योदय का स्वागत कृतज्ञता और नई ऊर्जा से करें।"
-      },
-      "file": "feed/21.webp",
-      "thumb": "feed/21_t.webp",
-      "aspectRatio": 0.8,
-      "tags": ["surya", "morning", "status"]
-    },
-    {
-      "id": "kartikeya-peacock-valor",
-      "god": { "en": "Lord Kartikeya", "hi": "श्री कार्तिकेय" },
-      "title": { "en": "Focus & Clarity", "hi": "एकाग्रता और तेज" },
-      "desc": {
-        "en": "A focused mind cuts through doubt effortlessly.",
-        "hi": "एकाग्र मन हर संदेह को सहज ही दूर कर देता है।"
-      },
-      "file": "feed/22.webp",
-      "thumb": "feed/22_t.webp",
-      "aspectRatio": 0.8,
-      "tags": ["kartikeya", "murugan", "status"]
+      "tags": [
+        "krishna",
+        "gita",
+        "status"
+      ],
+      "category": "krishna"
     },
     {
       "id": "tulsi-krishna-calm-courtyard",
-      "god": { "en": "Radha Krishna", "hi": "राधा कृष्ण" },
-      "title": { "en": "Courtyard Peace", "hi": "तुलसी आँगन" },
+      "god": {
+        "en": "Radha Krishna",
+        "hi": "राधा कृष्ण"
+      },
+      "title": {
+        "en": "Courtyard Peace",
+        "hi": "तुलसी आँगन"
+      },
       "desc": {
         "en": "A quiet prayer at dawn steadies the whole day.",
         "hi": "भोर की एक शांत प्रार्थना पूरे दिन को सँवार देती है।"
@@ -298,20 +282,12 @@
       "file": "feed/23.webp",
       "thumb": "feed/23_t.webp",
       "aspectRatio": 0.8,
-      "tags": ["krishna", "tulsi", "status"]
-    },
-    {
-      "id": "narasimha-golden-protector",
-      "god": { "en": "Lord Narasimha", "hi": "श्री नरसिंह" },
-      "title": { "en": "Fearless Faith", "hi": "अभय विश्वास" },
-      "desc": {
-        "en": "Truth is always protected, even in the darkest hour.",
-        "hi": "सबसे कठिन घड़ी में भी सत्य और भक्ति की रक्षा होती है।"
-      },
-      "file": "feed/24.webp",
-      "thumb": "feed/24_t.webp",
-      "aspectRatio": 0.8,
-      "tags": ["narasimha", "vishnu", "status"]
+      "tags": [
+        "krishna",
+        "tulsi",
+        "status"
+      ],
+      "category": "krishna"
     }
   ]
 }

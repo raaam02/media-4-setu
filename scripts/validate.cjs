@@ -32,6 +32,9 @@ function validateManifest(relPath, requiredFields) {
   }
   const ids = new Set()
   for (const item of data.items) {
+    if (relPath === 'feed/posts.json' && !['krishna','ram','shiv','hanuman'].includes(item.category)) {
+      fail(item.id + ' needs an approved Daily category')
+    }
     for (const field of requiredFields) {
       if (item[field] == null || item[field] === '') {
         fail(`${relPath} (${item.id || 'unknown'}): missing "${field}"`)
