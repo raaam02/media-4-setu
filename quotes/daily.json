@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "id": "quiet-start",
+      "en": "Give the first breath of the morning to the name you love.",
+      "hi": "सुबह की पहली साँस के साथ अपने प्यारे प्रभु का नाम लें।",
+      "source": {
+        "en": "JapSetu reflection",
+        "hi": "जपसेतु का विचार"
+      }
+    },
+    {
+      "id": "kindness",
+      "en": "Let the peace of your prayer reach someone through a kind word.",
+      "hi": "पूजा के बाद किसी से दो मीठे बोल कहें। आपका सुकून उन तक भी पहुँचेगा।",
+      "source": {
+        "en": "JapSetu reflection",
+        "hi": "जपसेतु का विचार"
+      }
+    },
+    {
+      "id": "return",
+      "en": "When the mind wanders, the next bead is a place to begin again.",
+      "hi": "मन भटके तो अगले मोती से फिर शुरू करें।",
+      "source": {
+        "en": "JapSetu reflection",
+        "hi": "जपसेतु का विचार"
+      }
+    },
+    {
+      "id": "thanks",
+      "en": "Before asking for more, remember one gift from today.",
+      "hi": "कुछ माँगने से पहले आज मिली एक खुशी के लिए धन्यवाद कहें।",
+      "source": {
+        "en": "JapSetu reflection",
+        "hi": "जपसेतु का विचार"
+      }
+    },
+    {
+      "id": "service",
+      "en": "A little time given to someone in need can also be a prayer.",
+      "hi": "किसी ज़रूरतमंद को थोड़ा समय देना भी पूजा है।",
+      "source": {
+        "en": "JapSetu reflection",
+        "hi": "जपसेतु का विचार"
+      }
+    },
+    {
+      "id": "patience",
+      "en": "One bead at a time, make room for patience.",
+      "hi": "हर मोती के साथ मन में थोड़ा धीरज आने दें।",
+      "source": {
+        "en": "JapSetu reflection",
+        "hi": "जपसेतु का विचार"
+      }
+    },
+    {
+      "id": "listening",
+      "en": "After the last chant, sit quietly for a moment and listen.",
+      "hi": "आखिरी जाप के बाद पल भर शांति से बैठें और मन की सुनें।",
+      "source": {
+        "en": "JapSetu reflection",
+        "hi": "जपसेतु का विचार"
+      }
+    }
+  ]
+}
