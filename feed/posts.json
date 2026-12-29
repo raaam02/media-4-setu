@@ -266,6 +266,31 @@
       "category": "krishna"
     },
     {
+      "id": "shiva-new-year-2027-hand",
+      "god": {
+        "en": "Lord Shiva",
+        "hi": "भगवान शिव"
+      },
+      "title": {
+        "en": "Into 2027 with Mahadev",
+        "hi": "महादेव के साथ 2027"
+      },
+      "desc": {
+        "en": "Step into the new year without fear. Mahadev is holding you.",
+        "hi": "नए साल में निडर होकर कदम रखें, महादेव आपको थामे हुए हैं।"
+      },
+      "file": "feed/25.webp",
+      "thumb": "feed/25_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "shiva",
+        "mahadev",
+        "newyear",
+        "status"
+      ],
+      "category": "shiv"
+    },
+    {
       "id": "tulsi-krishna-calm-courtyard",
       "god": {
         "en": "Radha Krishna",
@@ -288,6 +313,516 @@
         "status"
       ],
       "category": "krishna"
+    },
+    {
+      "id": "bal-krishna-calf-makhan",
+      "god": {
+        "en": "Bal Krishna",
+        "hi": "बाल कृष्ण"
+      },
+      "title": {
+        "en": "Kanha's Laughter",
+        "hi": "कान्हा की हँसी"
+      },
+      "desc": {
+        "en": "Where there is innocent love, there is Kanha.",
+        "hi": "जहाँ निश्छल प्रेम है, वहीं कान्हा हैं।"
+      },
+      "file": "feed/26.webp",
+      "thumb": "feed/26_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "krishna",
+        "balkrishna",
+        "status"
+      ],
+      "category": "krishna"
+    },
+    {
+      "id": "ram-golden-archer",
+      "god": {
+        "en": "Shri Rama",
+        "hi": "श्री राम"
+      },
+      "title": {
+        "en": "Steady Aim",
+        "hi": "अडिग लक्ष्य"
+      },
+      "desc": {
+        "en": "When the path is dharma, the aim never wavers.",
+        "hi": "जब राह धर्म की हो, तो लक्ष्य कभी नहीं डगमगाता।"
+      },
+      "file": "feed/27.webp",
+      "thumb": "feed/27_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "ram",
+        "dharma",
+        "status"
+      ],
+      "category": "ram"
+    },
+    {
+      "id": "hanuman-diya-prayer",
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Lost in Ram's Name",
+        "hi": "राम नाम में लीन"
+      },
+      "desc": {
+        "en": "Close your eyes, take Ram's name, and let the mind grow quiet.",
+        "hi": "आँखें बंद करें, राम नाम लें और मन को शांत होने दें।"
+      },
+      "file": "feed/28.webp",
+      "thumb": "feed/28_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "hanuman",
+        "bajrangbali",
+        "status"
+      ],
+      "category": "hanuman"
+    },
+    {
+      "id": "shiva-eclipse-trishul",
+      "god": {
+        "en": "Lord Shiva",
+        "hi": "भगवान शिव"
+      },
+      "title": {
+        "en": "Beyond Time",
+        "hi": "काल से परे"
+      },
+      "desc": {
+        "en": "No darkness is greater than Mahadev.",
+        "hi": "कोई भी अंधकार महादेव से बड़ा नहीं।"
+      },
+      "file": "feed/29.webp",
+      "thumb": "feed/29_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "shiva",
+        "mahakal",
+        "status"
+      ],
+      "category": "shiv"
+    },
+    {
+      "id": "ram-temple-darshan",
+      "god": {
+        "en": "Shri Rama",
+        "hi": "श्री राम"
+      },
+      "title": {
+        "en": "Darshan of Shri Ram",
+        "hi": "श्री राम के दर्शन"
+      },
+      "desc": {
+        "en": "One glimpse of Shri Ram, and the heart feels at home.",
+        "hi": "श्री राम की एक झलक, और मन को अपना घर मिल जाता है।"
+      },
+      "file": "feed/30.webp",
+      "thumb": "feed/30_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "ram",
+        "darshan",
+        "status"
+      ],
+      "category": "ram"
+    },
+    {
+      "id": "krishna-charan-lotus",
+      "god": {
+        "en": "Shri Krishna",
+        "hi": "श्री कृष्ण"
+      },
+      "title": {
+        "en": "At Your Feet",
+        "hi": "आपके चरणों में"
+      },
+      "desc": {
+        "en": "Leave your worries at Krishna's feet and walk on lighter.",
+        "hi": "अपनी चिंताएँ श्री कृष्ण के चरणों में रख दें और हल्के मन से आगे बढ़ें।"
+      },
+      "file": "feed/31.webp",
+      "thumb": "feed/31_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "krishna",
+        "sharanagati",
+        "status"
+      ],
+      "category": "krishna"
+    },
+    {
+      "id": "hanuman-sanjeevani-flight",
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Bringer of Sanjeevani",
+        "hi": "संजीवनी लाने वाले"
+      },
+      "desc": {
+        "en": "With devotion in the heart, even a mountain feels light.",
+        "hi": "हृदय में भक्ति हो, तो पर्वत भी हल्का लगता है।"
+      },
+      "file": "feed/32.webp",
+      "thumb": "feed/32_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "hanuman",
+        "sanjeevani",
+        "status"
+      ],
+      "category": "hanuman"
+    },
+    {
+      "id": "ram-vanvas-path",
+      "god": {
+        "en": "Shri Rama",
+        "hi": "श्री राम"
+      },
+      "title": {
+        "en": "The Forest Path",
+        "hi": "वन का पथ"
+      },
+      "desc": {
+        "en": "He left the palace behind, but never his dharma.",
+        "hi": "महल छोड़ दिया, पर धर्म कभी नहीं छोड़ा।"
+      },
+      "file": "feed/33.webp",
+      "thumb": "feed/33_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "ram",
+        "vanvas",
+        "status"
+      ],
+      "category": "ram"
+    },
+    {
+      "id": "krishna-govardhan-shelter",
+      "god": {
+        "en": "Shri Krishna",
+        "hi": "श्री कृष्ण"
+      },
+      "title": {
+        "en": "Shelter of Govardhan",
+        "hi": "गोवर्धन की छाया"
+      },
+      "desc": {
+        "en": "However heavy the storm, Krishna's shelter is greater.",
+        "hi": "तूफ़ान कितना भी बड़ा हो, श्री कृष्ण की शरण उससे बड़ी है।"
+      },
+      "file": "feed/34.webp",
+      "thumb": "feed/34_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "krishna",
+        "govardhan",
+        "status"
+      ],
+      "category": "krishna"
+    },
+    {
+      "id": "hanuman-ram-blessing",
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Blessed by Shri Ram",
+        "hi": "श्री राम का आशीर्वाद"
+      },
+      "desc": {
+        "en": "Greatest of all is the strength that bows in love.",
+        "hi": "सबसे बड़ी शक्ति वह है, जो प्रेम से झुकना जानती है।"
+      },
+      "file": "feed/35.webp",
+      "thumb": "feed/35_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "hanuman",
+        "ram",
+        "seva",
+        "status"
+      ],
+      "category": "hanuman"
+    },
+    {
+      "id": "hanuman-himalaya-shrine",
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Always Watching Over You",
+        "hi": "सदा आपके साथ"
+      },
+      "desc": {
+        "en": "Wherever Ram is remembered, Hanuman is near.",
+        "hi": "जहाँ राम का स्मरण है, वहाँ हनुमान पास ही हैं।"
+      },
+      "file": "feed/36.webp",
+      "thumb": "feed/36_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "hanuman",
+        "himalaya",
+        "status"
+      ],
+      "category": "hanuman"
+    },
+    {
+      "id": "bal-hanuman-sun-leap",
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Leap to the Sun",
+        "hi": "सूर्य की ओर छलाँग"
+      },
+      "desc": {
+        "en": "A fearless heart finds no sky too high.",
+        "hi": "निडर मन के लिए कोई आकाश ऊँचा नहीं।"
+      },
+      "file": "feed/37.webp",
+      "thumb": "feed/37_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "hanuman",
+        "balhanuman",
+        "status"
+      ],
+      "category": "hanuman"
+    },
+    {
+      "id": "shiva-ganga-starlight",
+      "god": {
+        "en": "Lord Shiva",
+        "hi": "भगवान शिव"
+      },
+      "title": {
+        "en": "Ganga in His Locks",
+        "hi": "जटाओं में गंगा"
+      },
+      "desc": {
+        "en": "When the mind is still, peace flows like the Ganga.",
+        "hi": "मन स्थिर हो, तो शांति गंगा की तरह बहती है।"
+      },
+      "file": "feed/38.webp",
+      "thumb": "feed/38_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "shiva",
+        "ganga",
+        "status"
+      ],
+      "category": "shiv"
+    },
+    {
+      "id": "ram-ayodhya-return-diyas",
+      "god": {
+        "en": "Sita Ram",
+        "hi": "सीता राम"
+      },
+      "title": {
+        "en": "Ram Comes Home",
+        "hi": "राम घर आए"
+      },
+      "desc": {
+        "en": "Light a lamp within, and welcome Shri Ram home.",
+        "hi": "मन में एक दीप जलाएँ और श्री राम का स्वागत करें।"
+      },
+      "file": "feed/39.webp",
+      "thumb": "feed/39_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "ram",
+        "sita",
+        "ayodhya",
+        "status"
+      ],
+      "category": "ram"
+    },
+    {
+      "id": "krishna-yamuna-moonlight",
+      "god": {
+        "en": "Shri Krishna",
+        "hi": "श्री कृष्ण"
+      },
+      "title": {
+        "en": "Flute by the Yamuna",
+        "hi": "यमुना तट की बाँसुरी"
+      },
+      "desc": {
+        "en": "Let the noise fade, and Krishna's flute can be heard.",
+        "hi": "शोर थम जाए, तो श्री कृष्ण की बाँसुरी सुनाई देती है।"
+      },
+      "file": "feed/40.webp",
+      "thumb": "feed/40_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "krishna",
+        "bansuri",
+        "status"
+      ],
+      "category": "krishna"
+    },
+    {
+      "id": "shivling-morning-abhishek",
+      "god": {
+        "en": "Lord Shiva",
+        "hi": "भगवान शिव"
+      },
+      "title": {
+        "en": "Morning Abhishek",
+        "hi": "प्रातः अभिषेक"
+      },
+      "desc": {
+        "en": "Offer a pure heart. Mahadev asks for nothing more.",
+        "hi": "निर्मल मन अर्पित करें, महादेव को और कुछ नहीं चाहिए।"
+      },
+      "file": "feed/41.webp",
+      "thumb": "feed/41_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "shiva",
+        "shivling",
+        "abhishek",
+        "status"
+      ],
+      "category": "shiv"
+    },
+    {
+      "id": "hanuman-sita-ram-within",
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Sita Ram Within",
+        "hi": "हृदय में सीता राम"
+      },
+      "desc": {
+        "en": "The one who holds Ram in the heart is never alone.",
+        "hi": "जिसके हृदय में राम हैं, वह कभी अकेला नहीं।"
+      },
+      "file": "feed/42.webp",
+      "thumb": "feed/42_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "hanuman",
+        "sitaram",
+        "bhakti",
+        "status"
+      ],
+      "category": "hanuman"
+    },
+    {
+      "id": "ram-shabari-berries",
+      "god": {
+        "en": "Shri Rama",
+        "hi": "श्री राम"
+      },
+      "title": {
+        "en": "Shabari's Berries",
+        "hi": "शबरी के बेर"
+      },
+      "desc": {
+        "en": "God looks at the love, not the offering.",
+        "hi": "भगवान भेंट नहीं, भाव देखते हैं।"
+      },
+      "file": "feed/43.webp",
+      "thumb": "feed/43_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "ram",
+        "shabari",
+        "bhakti",
+        "status"
+      ],
+      "category": "ram"
+    },
+    {
+      "id": "shiv-parvati-full-moon",
+      "god": {
+        "en": "Shiv Parvati",
+        "hi": "शिव पार्वती"
+      },
+      "title": {
+        "en": "Together in Silence",
+        "hi": "मौन में साथ"
+      },
+      "desc": {
+        "en": "Where there is trust, even silence speaks of love.",
+        "hi": "जहाँ विश्वास हो, वहाँ मौन भी प्रेम कहता है।"
+      },
+      "file": "feed/44.webp",
+      "thumb": "feed/44_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "shiva",
+        "parvati",
+        "status"
+      ],
+      "category": "shiv"
+    },
+    {
+      "id": "hanuman-ocean-gada",
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Before the Ocean",
+        "hi": "सागर के सामने"
+      },
+      "desc": {
+        "en": "No ocean is too wide when the work is Ram's.",
+        "hi": "काम राम का हो, तो कोई सागर बड़ा नहीं।"
+      },
+      "file": "feed/45.webp",
+      "thumb": "feed/45_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "hanuman",
+        "bajrangbali",
+        "courage",
+        "status"
+      ],
+      "category": "hanuman"
+    },
+    {
+      "id": "ram-serene-profile",
+      "god": {
+        "en": "Shri Rama",
+        "hi": "श्री राम"
+      },
+      "title": {
+        "en": "Calm of Shri Ram",
+        "hi": "श्री राम की शांति"
+      },
+      "desc": {
+        "en": "Stay calm in joy and in sorrow. That is Ram's way.",
+        "hi": "सुख हो या दुख, मन को शांत रखना ही राम का मार्ग है।"
+      },
+      "file": "feed/46.webp",
+      "thumb": "feed/46_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "ram",
+        "shanti",
+        "status"
+      ],
+      "category": "ram"
     }
   ]
 }
