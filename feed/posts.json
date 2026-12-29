@@ -267,6 +267,7 @@
     },
     {
       "id": "shiva-new-year-2027-hand",
+      "on": "2027-01-01",
       "god": {
         "en": "Lord Shiva",
         "hi": "भगवान शिव"
@@ -823,6 +824,30 @@
         "status"
       ],
       "category": "ram"
+    },
+    {
+      "id": "hanuman-forest-dhyan",
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Stillness Is Strength",
+        "hi": "शांति ही शक्ति है"
+      },
+      "desc": {
+        "en": "Sit quietly for a while. Real strength begins in a calm mind.",
+        "hi": "कुछ पल शांत बैठें। सच्ची शक्ति शांत मन से शुरू होती है।"
+      },
+      "file": "feed/47.webp",
+      "thumb": "feed/47_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "hanuman",
+        "dhyan",
+        "status"
+      ],
+      "category": "hanuman"
     }
   ]
 }
