@@ -1147,6 +1147,656 @@
         "status"
       ],
       "category": "hanuman"
+    },
+    {
+      "id": "krishna-flower-jhula",
+      "god": {
+        "en": "Shri Krishna",
+        "hi": "श्री कृष्ण"
+      },
+      "title": {
+        "en": "Kanha's Swing",
+        "hi": "कान्हा का झूला"
+      },
+      "desc": {
+        "en": "The swing is ready. Invite Kanha with love.",
+        "hi": "झूला सजा है, प्रेम से कान्हा को बुलाएं।"
+      },
+      "file": "feed/60.webp",
+      "thumb": "feed/60_t.webp",
+      "wallpaper": "feed/60_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "krishna",
+        "jhula",
+        "wallpaper",
+        "status"
+      ],
+      "category": "krishna"
+    },
+    {
+      "id": "shiva-rudraksha-mala",
+      "god": {
+        "en": "Lord Shiva",
+        "hi": "भगवान शिव"
+      },
+      "title": {
+        "en": "One Bead at a Time",
+        "hi": "एक-एक मनका"
+      },
+      "desc": {
+        "en": "One bead, one breath, one name. That is enough for today.",
+        "hi": "एक मनका, एक सांस, एक नाम। आज के लिए इतना ही बहुत है।"
+      },
+      "file": "feed/61.webp",
+      "thumb": "feed/61_t.webp",
+      "wallpaper": "feed/61_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "shiva",
+        "rudraksha",
+        "wallpaper",
+        "status"
+      ],
+      "category": "shiv"
+    },
+    {
+      "id": "hanuman-carrying-ram-lakshman",
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Carried with Love",
+        "hi": "प्रेम से उठाया भार"
+      },
+      "desc": {
+        "en": "When love carries the load, it is never heavy.",
+        "hi": "प्रेम से उठाया भार कभी भारी नहीं लगता।"
+      },
+      "file": "feed/62.webp",
+      "thumb": "feed/62_t.webp",
+      "wallpaper": "feed/62_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "hanuman",
+        "seva",
+        "wallpaper",
+        "status"
+      ],
+      "category": "hanuman"
+    },
+    {
+      "id": "ram-dhanush-sparrow",
+      "god": {
+        "en": "Shri Rama",
+        "hi": "श्री राम"
+      },
+      "title": {
+        "en": "Strength and Gentleness",
+        "hi": "शक्ति और कोमलता"
+      },
+      "desc": {
+        "en": "True strength is so gentle that a sparrow can rest on it.",
+        "hi": "सच्ची शक्ति इतनी कोमल है कि उस पर चिड़िया भी बैठ सके।"
+      },
+      "file": "feed/63.webp",
+      "thumb": "feed/63_t.webp",
+      "wallpaper": "feed/63_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "ram",
+        "dhanush",
+        "wallpaper",
+        "status"
+      ],
+      "category": "ram"
+    },
+    {
+      "id": "krishna-vasudev-yamuna",
+      "god": {
+        "en": "Shri Krishna",
+        "hi": "श्री कृष्ण"
+      },
+      "title": {
+        "en": "Safe Through the Storm",
+        "hi": "तूफान में भी सुरक्षित"
+      },
+      "desc": {
+        "en": "The night was dark, but the light of the world was in his basket.",
+        "hi": "रात अंधेरी थी, पर जग का उजाला उनकी टोकरी में था।"
+      },
+      "file": "feed/64.webp",
+      "thumb": "feed/64_t.webp",
+      "wallpaper": "feed/64_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "krishna",
+        "janmashtami",
+        "wallpaper",
+        "status"
+      ],
+      "category": "krishna"
+    },
+    {
+      "id": "hanuman-dhwaja-sky",
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Flag of Courage",
+        "hi": "साहस की ध्वजा"
+      },
+      "desc": {
+        "en": "Keep your courage high, and Hanuman ji goes with you.",
+        "hi": "अपना साहस ऊंचा रखें, हनुमान जी साथ चलते हैं।"
+      },
+      "file": "feed/65.webp",
+      "thumb": "feed/65_t.webp",
+      "wallpaper": "feed/65_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "hanuman",
+        "dhwaja",
+        "wallpaper",
+        "status"
+      ],
+      "category": "hanuman"
+    },
+    {
+      "id": "shiva-neelkanth-calm",
+      "god": {
+        "en": "Lord Shiva",
+        "hi": "भगवान शिव"
+      },
+      "title": {
+        "en": "Neelkanth",
+        "hi": "नीलकंठ"
+      },
+      "desc": {
+        "en": "He held the poison so that the world could live.",
+        "hi": "संसार जी सके, इसलिए शिव ने विष को कंठ में धारण किया।"
+      },
+      "file": "feed/66.webp",
+      "thumb": "feed/66_t.webp",
+      "wallpaper": "feed/66_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "shiva",
+        "neelkanth",
+        "wallpaper",
+        "status"
+      ],
+      "category": "shiv"
+    },
+    {
+      "id": "ram-paduka-steps",
+      "god": {
+        "en": "Shri Rama",
+        "hi": "श्री राम"
+      },
+      "title": {
+        "en": "Ram's Paduka",
+        "hi": "श्री राम की पादुका"
+      },
+      "desc": {
+        "en": "Bharat placed Ram's paduka above the throne and served with love.",
+        "hi": "भरत ने पादुका को सिंहासन पर रखा और प्रेम से सेवा की।"
+      },
+      "file": "feed/67.webp",
+      "thumb": "feed/67_t.webp",
+      "wallpaper": "feed/67_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "ram",
+        "bharat",
+        "wallpaper",
+        "status"
+      ],
+      "category": "ram"
+    },
+    {
+      "id": "radha-krishna-lotus-leaf-rain",
+      "god": {
+        "en": "Shri Krishna",
+        "hi": "श्री कृष्ण"
+      },
+      "title": {
+        "en": "Under One Leaf",
+        "hi": "एक ही पत्ते तले"
+      },
+      "desc": {
+        "en": "With the one you love, even the rain is a blessing.",
+        "hi": "प्रिय का साथ हो, तो वर्षा भी आशीर्वाद है।"
+      },
+      "file": "feed/68.webp",
+      "thumb": "feed/68_t.webp",
+      "wallpaper": "feed/68_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "krishna",
+        "radha",
+        "wallpaper",
+        "status"
+      ],
+      "category": "krishna"
+    },
+    {
+      "id": "hanuman-tail-throne",
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "A Seat of His Own",
+        "hi": "अपना आसन स्वयं"
+      },
+      "desc": {
+        "en": "They gave him no seat, so Hanuman made his own.",
+        "hi": "आसन न मिला, तो हनुमान जी ने अपना आसन स्वयं बना लिया।"
+      },
+      "file": "feed/69.webp",
+      "thumb": "feed/69_t.webp",
+      "wallpaper": "feed/69_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "hanuman",
+        "courage",
+        "wallpaper",
+        "status"
+      ],
+      "category": "hanuman"
+    },
+    {
+      "id": "shiva-trishul-snow",
+      "god": {
+        "en": "Lord Shiva",
+        "hi": "भगवान शिव"
+      },
+      "title": {
+        "en": "Quiet Power",
+        "hi": "मौन शक्ति"
+      },
+      "desc": {
+        "en": "The trishul stands in silence, and still it protects.",
+        "hi": "त्रिशूल मौन खड़ा है, फिर भी रक्षा करता है।"
+      },
+      "file": "feed/70.webp",
+      "thumb": "feed/70_t.webp",
+      "wallpaper": "feed/70_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "shiva",
+        "trishul",
+        "wallpaper",
+        "status"
+      ],
+      "category": "shiv"
+    },
+    {
+      "id": "krishna-kaliya-dance",
+      "god": {
+        "en": "Shri Krishna",
+        "hi": "श्री कृष्ण"
+      },
+      "title": {
+        "en": "Above Every Fear",
+        "hi": "हर भय से ऊपर"
+      },
+      "desc": {
+        "en": "Stand calm above your fears, like Krishna on Kaliya.",
+        "hi": "कालिया पर कृष्ण की तरह, अपने भय से ऊपर शांत खड़े रहें।"
+      },
+      "file": "feed/71.webp",
+      "thumb": "feed/71_t.webp",
+      "wallpaper": "feed/71_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "krishna",
+        "kaliya",
+        "wallpaper",
+        "status"
+      ],
+      "category": "krishna"
+    },
+    {
+      "id": "ram-holding-jatayu",
+      "god": {
+        "en": "Shri Rama",
+        "hi": "श्री राम"
+      },
+      "title": {
+        "en": "Ram and Jatayu",
+        "hi": "राम और जटायु"
+      },
+      "desc": {
+        "en": "Jatayu gave everything for what was right, and Ram held him close.",
+        "hi": "जटायु ने धर्म के लिए सब कुछ दिया, और राम ने उन्हें गले लगाया।"
+      },
+      "file": "feed/72.webp",
+      "thumb": "feed/72_t.webp",
+      "wallpaper": "feed/72_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "ram",
+        "jatayu",
+        "wallpaper",
+        "status"
+      ],
+      "category": "ram"
+    },
+    {
+      "id": "hanuman-anjana-lap",
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "In His Mother's Arms",
+        "hi": "मां अंजना की गोद"
+      },
+      "desc": {
+        "en": "Even the mightiest first rested in a mother's arms.",
+        "hi": "सबसे बलवान ने भी पहले मां की गोद में विश्राम किया।"
+      },
+      "file": "feed/73.webp",
+      "thumb": "feed/73_t.webp",
+      "wallpaper": "feed/73_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "hanuman",
+        "anjana",
+        "wallpaper",
+        "status"
+      ],
+      "category": "hanuman"
+    },
+    {
+      "id": "shiva-nataraja-yellow",
+      "god": {
+        "en": "Lord Shiva",
+        "hi": "भगवान शिव"
+      },
+      "title": {
+        "en": "The Cosmic Dance",
+        "hi": "नटराज का नृत्य"
+      },
+      "desc": {
+        "en": "Endings and beginnings are steps of the same dance.",
+        "hi": "अंत और आरंभ, एक ही नृत्य के दो कदम हैं।"
+      },
+      "file": "feed/74.webp",
+      "thumb": "feed/74_t.webp",
+      "wallpaper": "feed/74_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "shiva",
+        "nataraja",
+        "wallpaper",
+        "status"
+      ],
+      "category": "shiv"
+    },
+    {
+      "id": "krishna-draupadi-endless-sari",
+      "god": {
+        "en": "Shri Krishna",
+        "hi": "श्री कृष्ण"
+      },
+      "title": {
+        "en": "He Always Hears",
+        "hi": "वे सदा सुनते हैं"
+      },
+      "desc": {
+        "en": "When Draupadi called with all her heart, Krishna's help had no end.",
+        "hi": "द्रौपदी ने मन से पुकारा, तो कृष्ण की कृपा का अंत न रहा।"
+      },
+      "file": "feed/75.webp",
+      "thumb": "feed/75_t.webp",
+      "wallpaper": "feed/75_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "krishna",
+        "faith",
+        "wallpaper",
+        "status"
+      ],
+      "category": "krishna"
+    },
+    {
+      "id": "ram-ayodhya-glowing-gate",
+      "god": {
+        "en": "Shri Rama",
+        "hi": "श्री राम"
+      },
+      "title": {
+        "en": "Welcome Home, Ram",
+        "hi": "स्वागत है, श्री राम"
+      },
+      "desc": {
+        "en": "Light one lamp in your heart, and Ram comes home.",
+        "hi": "मन में एक दीप जलाएं, राम घर आएंगे।"
+      },
+      "file": "feed/76.webp",
+      "thumb": "feed/76_t.webp",
+      "wallpaper": "feed/76_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "ram",
+        "ayodhya",
+        "wallpaper",
+        "status"
+      ],
+      "category": "ram"
+    },
+    {
+      "id": "hanuman-ashok-vatika-ring",
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "A Sign of Hope",
+        "hi": "आशा की निशानी"
+      },
+      "desc": {
+        "en": "Even in the hardest days, a message of hope can arrive.",
+        "hi": "सबसे कठिन दिनों में भी आशा का संदेश आ सकता है।"
+      },
+      "file": "feed/77.webp",
+      "thumb": "feed/77_t.webp",
+      "wallpaper": "feed/77_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "hanuman",
+        "hope",
+        "wallpaper",
+        "status"
+      ],
+      "category": "hanuman"
+    },
+    {
+      "id": "krishna-sarathi-horse",
+      "god": {
+        "en": "Shri Krishna",
+        "hi": "श्री कृष्ण"
+      },
+      "title": {
+        "en": "The Gentle Charioteer",
+        "hi": "कोमल सारथी"
+      },
+      "desc": {
+        "en": "Give Krishna the reins, and let your mind be calm.",
+        "hi": "जीवन की डोर कृष्ण को सौंपें और मन शांत रखें।"
+      },
+      "file": "feed/78.webp",
+      "thumb": "feed/78_t.webp",
+      "wallpaper": "feed/78_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "krishna",
+        "sarathi",
+        "wallpaper",
+        "status"
+      ],
+      "category": "krishna"
+    },
+    {
+      "id": "shiva-ardhanarishvara",
+      "god": {
+        "en": "Lord Shiva",
+        "hi": "भगवान शिव"
+      },
+      "title": {
+        "en": "Two Halves, One Whole",
+        "hi": "दो रूप, एक स्वरूप"
+      },
+      "desc": {
+        "en": "Shiva and Shakti are never apart.",
+        "hi": "शिव और शक्ति कभी अलग नहीं हैं।"
+      },
+      "file": "feed/79.webp",
+      "thumb": "feed/79_t.webp",
+      "wallpaper": "feed/79_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "shiva",
+        "shakti",
+        "wallpaper",
+        "status"
+      ],
+      "category": "shiv"
+    },
+    {
+      "id": "ram-kevat-misty-boat",
+      "god": {
+        "en": "Shri Rama",
+        "hi": "श्री राम"
+      },
+      "title": {
+        "en": "Kevat's Boat",
+        "hi": "केवट की नाव"
+      },
+      "desc": {
+        "en": "Kevat asked for no fare, only for Shri Ram's grace.",
+        "hi": "केवट ने उतराई नहीं, केवल श्री राम की कृपा चाही।"
+      },
+      "file": "feed/80.webp",
+      "thumb": "feed/80_t.webp",
+      "wallpaper": "feed/80_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "ram",
+        "kevat",
+        "wallpaper",
+        "status"
+      ],
+      "category": "ram"
+    },
+    {
+      "id": "hanuman-singing-ram",
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Lost in Ram's Name",
+        "hi": "राम नाम में मगन"
+      },
+      "desc": {
+        "en": "Sing the name with love. The tune does not matter.",
+        "hi": "प्रेम से नाम गाएं, सुर की चिंता न करें।"
+      },
+      "file": "feed/81.webp",
+      "thumb": "feed/81_t.webp",
+      "wallpaper": "feed/81_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "hanuman",
+        "kirtan",
+        "wallpaper",
+        "status"
+      ],
+      "category": "hanuman"
+    },
+    {
+      "id": "krishna-asleep-with-cow",
+      "god": {
+        "en": "Shri Krishna",
+        "hi": "श्री कृष्ण"
+      },
+      "title": {
+        "en": "Peaceful Sleep",
+        "hi": "चैन की नींद"
+      },
+      "desc": {
+        "en": "Rest without worry. Kanha is close by.",
+        "hi": "निश्चिंत होकर विश्राम करें, कान्हा पास ही हैं।"
+      },
+      "file": "feed/82.webp",
+      "thumb": "feed/82_t.webp",
+      "wallpaper": "feed/82_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "krishna",
+        "gomata",
+        "wallpaper",
+        "status"
+      ],
+      "category": "krishna"
+    },
+    {
+      "id": "shiva-ganga-from-behind",
+      "god": {
+        "en": "Lord Shiva",
+        "hi": "भगवान शिव"
+      },
+      "title": {
+        "en": "The River and the Stillness",
+        "hi": "प्रवाह और स्थिरता"
+      },
+      "desc": {
+        "en": "Let life flow. Stay still within, like Shiva.",
+        "hi": "जीवन को बहने दें, भीतर शिव की तरह स्थिर रहें।"
+      },
+      "file": "feed/83.webp",
+      "thumb": "feed/83_t.webp",
+      "wallpaper": "feed/83_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "shiva",
+        "ganga",
+        "wallpaper",
+        "status"
+      ],
+      "category": "shiv"
+    },
+    {
+      "id": "ram-vanvas-tall-trees",
+      "god": {
+        "en": "Shri Rama",
+        "hi": "श्री राम"
+      },
+      "title": {
+        "en": "Walking Together",
+        "hi": "साथ-साथ वन में"
+      },
+      "desc": {
+        "en": "The forest feels smaller when you walk it together.",
+        "hi": "साथ हो, तो घना वन भी छोटा लगता है।"
+      },
+      "file": "feed/84.webp",
+      "thumb": "feed/84_t.webp",
+      "wallpaper": "feed/84_w.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "ram",
+        "vanvas",
+        "wallpaper",
+        "status"
+      ],
+      "category": "ram"
     }
   ]
 }
