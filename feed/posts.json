@@ -848,6 +848,105 @@
         "status"
       ],
       "category": "hanuman"
+    },
+    {
+      "id": "hanuman-above-clouds",
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Above the Clouds",
+        "hi": "बादलों के पार"
+      },
+      "desc": {
+        "en": "Carry Ram in your heart, and even a mountain feels light.",
+        "hi": "मन में राम हों, तो पर्वत भी हल्का लगता है।"
+      },
+      "file": "feed/48.webp",
+      "thumb": "feed/48_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "hanuman",
+        "sanjeevani",
+        "courage",
+        "status"
+      ],
+      "category": "hanuman"
+    },
+    {
+      "id": "krishna-flute-still-water",
+      "god": {
+        "en": "Shri Krishna",
+        "hi": "श्री कृष्ण"
+      },
+      "title": {
+        "en": "The Silent Flute",
+        "hi": "मौन बांसुरी"
+      },
+      "desc": {
+        "en": "When the mind grows still, Krishna's flute can be heard within.",
+        "hi": "मन शांत हो, तो कान्हा की बांसुरी भीतर ही सुनाई देती है।"
+      },
+      "file": "feed/49.webp",
+      "thumb": "feed/49_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "krishna",
+        "bansuri",
+        "peace",
+        "status"
+      ],
+      "category": "krishna"
+    },
+    {
+      "id": "ram-hill-sunset",
+      "god": {
+        "en": "Shri Rama",
+        "hi": "श्री राम"
+      },
+      "title": {
+        "en": "Steady on the Path",
+        "hi": "पथ पर अडिग"
+      },
+      "desc": {
+        "en": "The path may be long. Walk it with truth, as Shri Ram did.",
+        "hi": "राह लंबी हो सकती है। श्री राम की तरह सत्य के साथ चलते रहें।"
+      },
+      "file": "feed/50.webp",
+      "thumb": "feed/50_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "ram",
+        "dharma",
+        "status"
+      ],
+      "category": "ram"
+    },
+    {
+      "id": "shiva-kailash-crescent",
+      "god": {
+        "en": "Lord Shiva",
+        "hi": "भगवान शिव"
+      },
+      "title": {
+        "en": "Silence of Kailash",
+        "hi": "कैलाश का मौन"
+      },
+      "desc": {
+        "en": "Be as still as the mountain, and let your thoughts flow by like the Ganga.",
+        "hi": "पर्वत की तरह स्थिर रहें, विचारों को गंगा की तरह बह जाने दें।"
+      },
+      "file": "feed/51.webp",
+      "thumb": "feed/51_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "shiva",
+        "kailash",
+        "dhyan",
+        "status"
+      ],
+      "category": "shiv"
     }
   ]
 }
