@@ -947,6 +947,206 @@
         "status"
       ],
       "category": "shiv"
+    },
+    {
+      "id": "hanuman-gada-banyan",
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Strength at Rest",
+        "hi": "विश्राम में शक्ति"
+      },
+      "desc": {
+        "en": "True strength knows when to rest.",
+        "hi": "सच्ची शक्ति जानती है कि कब विश्राम करना है।"
+      },
+      "file": "feed/52.webp",
+      "thumb": "feed/52_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "hanuman",
+        "gada",
+        "shakti",
+        "status"
+      ],
+      "category": "hanuman"
+    },
+    {
+      "id": "krishna-footprints-sand",
+      "god": {
+        "en": "Shri Krishna",
+        "hi": "श्री कृष्ण"
+      },
+      "title": {
+        "en": "In His Footsteps",
+        "hi": "कान्हा के पदचिह्न"
+      },
+      "desc": {
+        "en": "Take one small step towards Krishna today.",
+        "hi": "आज कान्हा की ओर एक छोटा कदम बढ़ाएं।"
+      },
+      "file": "feed/53.webp",
+      "thumb": "feed/53_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "krishna",
+        "charan",
+        "bhakti",
+        "status"
+      ],
+      "category": "krishna"
+    },
+    {
+      "id": "ram-setu-from-above",
+      "god": {
+        "en": "Shri Rama",
+        "hi": "श्री राम"
+      },
+      "title": {
+        "en": "One Stone at a Time",
+        "hi": "एक-एक पत्थर से सेतु"
+      },
+      "desc": {
+        "en": "With faith and patience, a path appears even across the sea.",
+        "hi": "विश्वास और धैर्य हो, तो सागर पर भी राह बन जाती है।"
+      },
+      "file": "feed/54.webp",
+      "thumb": "feed/54_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "ram",
+        "ramsetu",
+        "faith",
+        "status"
+      ],
+      "category": "ram"
+    },
+    {
+      "id": "shivling-bilva-leaf",
+      "god": {
+        "en": "Lord Shiva",
+        "hi": "भगवान शिव"
+      },
+      "title": {
+        "en": "A Single Leaf",
+        "hi": "एक बेलपत्र"
+      },
+      "desc": {
+        "en": "One leaf offered with love is enough for Mahadev.",
+        "hi": "प्रेम से चढ़ाया एक बेलपत्र भी महादेव के लिए बहुत है।"
+      },
+      "file": "feed/55.webp",
+      "thumb": "feed/55_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "shiva",
+        "shivling",
+        "belpatra",
+        "status"
+      ],
+      "category": "shiv"
+    },
+    {
+      "id": "krishna-makhan-matki",
+      "god": {
+        "en": "Shri Krishna",
+        "hi": "श्री कृष्ण"
+      },
+      "title": {
+        "en": "Almost There",
+        "hi": "बस थोड़ा और"
+      },
+      "desc": {
+        "en": "Keep reaching with a happy heart, like little Kanha.",
+        "hi": "नन्हे कान्हा की तरह, हंसते हुए कोशिश करते रहें।"
+      },
+      "file": "feed/56.webp",
+      "thumb": "feed/56_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "krishna",
+        "makhan",
+        "joy",
+        "status"
+      ],
+      "category": "krishna"
+    },
+    {
+      "id": "nandi-waiting-shiva",
+      "god": {
+        "en": "Lord Shiva",
+        "hi": "भगवान शिव"
+      },
+      "title": {
+        "en": "Waiting Like Nandi",
+        "hi": "नंदी जैसी प्रतीक्षा"
+      },
+      "desc": {
+        "en": "Nandi asks for nothing. He simply sits and looks at Shiva.",
+        "hi": "नंदी कुछ नहीं मांगते, बस बैठकर शिव को निहारते हैं।"
+      },
+      "file": "feed/57.webp",
+      "thumb": "feed/57_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "shiva",
+        "nandi",
+        "bhakti",
+        "status"
+      ],
+      "category": "shiv"
+    },
+    {
+      "id": "ram-squirrel-blessing",
+      "god": {
+        "en": "Shri Rama",
+        "hi": "श्री राम"
+      },
+      "title": {
+        "en": "No Service Is Small",
+        "hi": "कोई सेवा छोटी नहीं"
+      },
+      "desc": {
+        "en": "The squirrel carried only small pebbles, and Shri Ram noticed.",
+        "hi": "गिलहरी छोटे-छोटे कंकड़ ही लाई, पर श्री राम ने उसे भी देखा।"
+      },
+      "file": "feed/58.webp",
+      "thumb": "feed/58_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "ram",
+        "seva",
+        "kindness",
+        "status"
+      ],
+      "category": "ram"
+    },
+    {
+      "id": "hanuman-sindoor-pranam",
+      "god": {
+        "en": "Shri Hanuman",
+        "hi": "श्री हनुमान"
+      },
+      "title": {
+        "en": "Strength That Bows",
+        "hi": "झुकने वाली शक्ति"
+      },
+      "desc": {
+        "en": "The strongest one is also the most humble.",
+        "hi": "जो सबसे बलवान है, वही सबसे विनम्र भी है।"
+      },
+      "file": "feed/59.webp",
+      "thumb": "feed/59_t.webp",
+      "aspectRatio": 0.8,
+      "tags": [
+        "hanuman",
+        "bajrangbali",
+        "humility",
+        "status"
+      ],
+      "category": "hanuman"
     }
   ]
 }
