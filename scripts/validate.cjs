@@ -40,6 +40,9 @@ function validateManifest(relPath, requiredFields) {
         fail(`${relPath} (${item.id || 'unknown'}): missing "${field}"`)
       }
     }
+    if (item.from && !/^\d{4}-\d\d-\d\dT(05|17):00$/.test(item.from)) {
+      fail(`${relPath} (${item.id}): "from" must look like 2027-01-02T05:00 or T17:00`)
+    }
     if (ids.has(item.id)) fail(`${relPath}: duplicate id "${item.id}"`)
     ids.add(item.id)
 
